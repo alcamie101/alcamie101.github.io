@@ -692,6 +692,12 @@ async function main() {
       isArchived: Boolean(repo.archived),
       url: isPrivate ? null : repo.html_url,
       homepage: isPrivate ? (override.publicDemoUrl || null) : (repo.homepage || null),
+      relatedLink: !isPrivate && override.relatedLink?.url
+        ? {
+            label: String(override.relatedLink.label || 'Related Link'),
+            url: String(override.relatedLink.url),
+          }
+        : null,
       parentFullName: isFork ? parentFullName : null,
       parentUrl: isFork ? parentUrl : null,
       contributionBranch: isFork ? contributionBranch : null,

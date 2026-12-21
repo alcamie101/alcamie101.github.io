@@ -98,10 +98,14 @@
     "displayName": "Zook Astro",
     "category": "3D Simulation & WebGL",
     "accentColor": "#6366F1",
-    "tagline": "Galactic sector & star system evolution simulator in 3D",
-    "summary": "Interactive TypeScript, React Three Fiber, and Three.js astrophysics simulator featuring a 180k-star Milky Way backdrop, volumetric nebulae, procedural planetary textures, solar raytracing, and generative cosmic audio.",
-    "highlights": ["React Three Fiber", "Three.js", "TypeScript", "Web Audio"],
-    "historyNote": "Refactored in October 2026 from a single monolithic HTML experiment into a modular React Three Fiber 3D architecture, with ongoing environment automation in December 2026.",
+    "tagline": "3D galactic sector & star system simulator — built by my son (@zavlong), initial web frontend framework by me",
+    "summary": "Interactive TypeScript, React Three Fiber, and Three.js astrophysics simulator — primarily my son's work (@zavlong), who built all of the backend and astrophysics simulation logic while I contributed the initial web frontend framework. He later forked the project to his own GitHub to continue development.",
+    "highlights": ["Son's Project", "React Three Fiber", "Three.js", "TypeScript"],
+    "historyNote": "Started here in October 2026 with the initial web frontend framework; my son (@zavlong) built all of the backend simulation and astrophysics engine and later forked the repository to zavlong/zook-astro on his own GitHub.",
+    "relatedLink": {
+      "label": "Active Fork (@zavlong/zook-astro)",
+      "url": "https://github.com/zavlong/zook-astro"
+    },
     "featuredOrder": 6,
     "architectureDiagram": {
       "title": "3D Astrophysics Simulation & R3F Rendering Pipeline",

@@ -416,6 +416,7 @@ function openHistoryModal(repoName, triggerEl) {
     ? `<span class="private-label">Private repository — source code and commit links intentionally omitted.</span>`
     : `<div style="display:flex;gap:0.6rem;flex-wrap:wrap;">
         <a class="btn-primary" href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer">Open on GitHub ↗</a>
+        ${r.relatedLink?.url ? `<a class="btn-history" style="text-decoration:none;display:inline-flex;align-items:center;" href="${escapeHtml(r.relatedLink.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(r.relatedLink.label)} ↗</a>` : ''}
         ${r.contributionBranchUrl ? `<a class="btn-history" style="text-decoration:none;display:inline-flex;align-items:center;" href="${escapeHtml(r.contributionBranchUrl)}" target="_blank" rel="noopener noreferrer">Contributed Branch ↗</a>` : ''}
         ${r.homepage ? `<a class="btn-history" style="text-decoration:none;display:inline-flex;align-items:center;" href="${escapeHtml(r.homepage)}" target="_blank" rel="noopener noreferrer">Homepage ↗</a>` : ''}
         ${r.isFork && r.parentUrl ? `<a class="btn-history" style="text-decoration:none;display:inline-flex;align-items:center;" href="${escapeHtml(r.parentUrl)}" target="_blank" rel="noopener noreferrer">Upstream (${escapeHtml(r.parentFullName)}) ↗</a>` : ''}
