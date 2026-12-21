@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-21T00:26:35.201Z",
+  "syncedAt": "2026-12-21T04:20:35.210Z",
   "syncCapabilities": {
     "privateAutoSync": false
   },
@@ -8,7 +8,7 @@
     "name": "Chris Long",
     "avatarUrl": "https://avatars.githubusercontent.com/u/1836567?v=4",
     "htmlUrl": "https://github.com/alcamie101",
-    "company": "ViiMed",
+    "company": null,
     "location": "Nth Sutton NH",
     "followers": 6,
     "following": 14,
@@ -51,13 +51,25 @@
       "contributionBranch": null,
       "contributionBranchUrl": null,
       "defaultBranch": "master",
-      "primaryLanguage": "Ruby",
+      "primaryLanguage": "JavaScript",
       "languages": [
         {
-          "name": "Ruby",
-          "bytes": 3083,
-          "percent": 100,
-          "color": "#701516"
+          "name": "JavaScript",
+          "bytes": 111030,
+          "percent": 71,
+          "color": "#f7df1e"
+        },
+        {
+          "name": "CSS",
+          "bytes": 31012,
+          "percent": 20,
+          "color": "#663399"
+        },
+        {
+          "name": "HTML",
+          "bytes": 13404,
+          "percent": 9,
+          "color": "#e34c26"
         }
       ],
       "stars": 0,
