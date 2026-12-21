@@ -1,0 +1,1293 @@
+{
+  "syncedAt": "2026-12-21T00:22:02.679Z",
+  "syncCapabilities": {
+    "privateAutoSync": true
+  },
+  "profile": {
+    "login": "alcamie101",
+    "name": "Chris Long",
+    "avatarUrl": "https://avatars.githubusercontent.com/u/1836567?v=4",
+    "htmlUrl": "https://github.com/alcamie101",
+    "company": "ViiMed",
+    "location": "Nth Sutton NH",
+    "followers": 6,
+    "following": 14,
+    "createdAt": "2012-06-10T23:20:39Z"
+  },
+  "stats": {
+    "totalRepos": 11,
+    "originalRepos": 10,
+    "forkRepos": 1,
+    "publicRepos": 6,
+    "privateRepos": 5,
+    "totalOriginalCommits": 647,
+    "totalCommits": 650,
+    "activeSinceYear": 2015,
+    "latestYear": 2026
+  },
+  "repos": [
+    {
+      "name": "alcamie101.github.io",
+      "displayName": "alcamie101.github.io",
+      "category": "Portfolio & Automation",
+      "accentColor": "#38BDF8",
+      "tagline": "Self-updating GitHub project atlas & living history site",
+      "summary": "Zero-dependency static portfolio deployed on GitHub Pages that automatically tracks new repositories, authored commits, language breakdowns, and project timelines via scheduled GitHub Actions.",
+      "highlights": [
+        "GitHub Pages",
+        "GitHub Actions",
+        "Vanilla JS",
+        "SVG Generator"
+      ],
+      "historyNote": "Originally created on New Year's Day 2015 as a placeholder Jekyll site and rebuilt in December 2026 into an automated living project atlas.",
+      "isPrivate": false,
+      "isFork": false,
+      "isArchived": false,
+      "url": "https://github.com/alcamie101/alcamie101.github.io",
+      "homepage": null,
+      "parentFullName": null,
+      "parentUrl": null,
+      "contributionBranch": null,
+      "contributionBranchUrl": null,
+      "defaultBranch": "master",
+      "primaryLanguage": "Ruby",
+      "languages": [
+        {
+          "name": "Ruby",
+          "bytes": 3083,
+          "percent": 100,
+          "color": "#701516"
+        }
+      ],
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2015-01-01T00:56:22Z",
+      "pushedAt": "2026-12-21T00:00:49Z",
+      "firstCommitDate": "2015-01-01",
+      "lastCommitDate": "2026-12-21",
+      "totalCommits": 8,
+      "activitySeries": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4
+      ],
+      "activityWindowLabel": "Last 12 months",
+      "milestones": [
+        {
+          "date": "2026-12-21",
+          "type": "feat",
+          "message": "feat: add app screenshots gallery, accurate architecture diagrams, and lightbox to project modals",
+          "sha": "7eada58",
+          "url": "https://github.com/alcamie101/alcamie101.github.io/commit/7eada587e8252d3d6fae8336594d5660ffd4400c"
+        },
+        {
+          "date": "2026-12-20",
+          "type": "feat",
+          "message": "feat: include secondary backend languages in filter bar and highlight RayClayPrint Rust backend",
+          "sha": "778fdb8",
+          "url": "https://github.com/alcamie101/alcamie101.github.io/commit/778fdb8cf7255e4ead876296cbb58a8ccce05334"
+        },
+        {
+          "date": "2026-12-20",
+          "type": "feat",
+          "message": "feat: exclude uncontributed forks and highlight authored fork contributions",
+          "sha": "28d23a8",
+          "url": "https://github.com/alcamie101/alcamie101.github.io/commit/28d23a804f9625349329c9fc0990d0a461307d46"
+        },
+        {
+          "date": "2026-12-20",
+          "type": "feat",
+          "message": "feat: build automated GitHub portfolio atlas with thumbnails and project histories",
+          "sha": "dae1fb2",
+          "url": "https://github.com/alcamie101/alcamie101.github.io/commit/dae1fb2a383fc36235d13264f160fd5949cb319b"
+        },
+        {
+          "date": "2015-01-01",
+          "type": "update",
+          "message": "added index",
+          "sha": "7336432",
+          "url": "https://github.com/alcamie101/alcamie101.github.io/commit/73364323494ece37975b0f23e74f9d7b2548864a"
+        },
+        {
+          "date": "2015-01-01",
+          "type": "init",
+          "message": "Initial commit",
+          "sha": "df9a18f",
+          "url": "https://github.com/alcamie101/alcamie101.github.io/commit/df9a18f678853feabbf0f9dafde873f274f3fe54"
+        }
+      ],
+      "featuredOrder": 10,
+      "thumbnail": "assets/thumbnails/alcamie101.github.io.webp",
+      "thumbnailType": "custom",
+      "screenshots": [
+        {
+          "src": "assets/screenshots/alcamie101.github.io/01-atlas-hero.webp",
+          "caption": "Live Project Atlas hero, KPI strip, and 2015–2026 Evolution Timeline"
+        },
+        {
+          "src": "assets/screenshots/alcamie101.github.io/02-project-grid.webp",
+          "caption": "Custom 16:9 project cards with multi-language filter bar"
+        },
+        {
+          "src": "assets/screenshots/alcamie101.github.io/03-light-theme.webp",
+          "caption": "Built-in light theme toggle with persisted user preference"
+        }
+      ],
+      "architectureDiagram": {
+        "src": "assets/architecture/alcamie101.github.io.svg",
+        "title": "Self-Updating GitHub Pages Atlas Architecture",
+        "caption": "Push, hourly cron, manual, and dispatch triggers invoke a zero-dependency Node 22 sync script that filters forks, sanitizes private cards, generates fallback SVGs, and deploys via GitHub Pages."
+      }
+    },
+    {
+      "name": "companysmith",
+      "displayName": "CompanySmith",
+      "category": "SaaS Platform",
+      "accentColor": "#34D399",
+      "tagline": "Autonomous startup creation studio & guided formation platform",
+      "summary": "Multi-tenant SaaS startup creation studio guiding founders through a 6-stage setup wizard covering entity selection across all 50 US states plus DC, S-Corp tracks, compliance workflows, and isolated venture previews.",
+      "highlights": [
+        "Go",
+        "React",
+        "PostgreSQL",
+        "Cloud Native"
+      ],
+      "historyNote": "Rapidly architected in December 2026 from initial multi-tenant Go + React foundation to a full 51-state catalog and redesigned public showcase.",
+      "isPrivate": true,
+      "isFork": false,
+      "isArchived": false,
+      "url": null,
+      "homepage": null,
+      "parentFullName": null,
+      "parentUrl": null,
+      "contributionBranch": null,
+      "contributionBranchUrl": null,
+      "defaultBranch": null,
+      "primaryLanguage": "Go",
+      "languages": [
+        {
+          "name": "Go",
+          "bytes": 1795615,
+          "percent": 62,
+          "color": "#00add8"
+        },
+        {
+          "name": "TypeScript",
+          "bytes": 815157,
+          "percent": 28,
+          "color": "#3178c6"
+        },
+        {
+          "name": "CSS",
+          "bytes": 209981,
+          "percent": 7,
+          "color": "#663399"
+        },
+        {
+          "name": "PLpgSQL",
+          "bytes": 53143,
+          "percent": 2,
+          "color": "#336791"
+        },
+        {
+          "name": "HTML",
+          "bytes": 1039,
+          "percent": 1,
+          "color": "#e34c26"
+        },
+        {
+          "name": "Dockerfile",
+          "bytes": 702,
+          "percent": 1,
+          "color": "#384d54"
+        }
+      ],
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2026-12-20T00:51:24Z",
+      "pushedAt": "2026-12-20T07:44:27Z",
+      "firstCommitDate": "2026-12-20",
+      "lastCommitDate": "2026-12-20",
+      "totalCommits": 20,
+      "activitySeries": [
+        3,
+        2,
+        0,
+        0,
+        0,
+        4,
+        2,
+        2,
+        2,
+        1,
+        2,
+        2
+      ],
+      "activityWindowLabel": "Dec–Dec 2026",
+      "milestones": [
+        {
+          "date": "2026-12-20",
+          "type": "update",
+          "message": "Active development (2026-12) — 20 commits",
+          "sha": null,
+          "url": null
+        },
+        {
+          "date": "2026-12-20",
+          "type": "init",
+          "message": "Initial repository foundation",
+          "sha": null,
+          "url": null
+        }
+      ],
+      "featuredOrder": 1,
+      "thumbnail": "assets/thumbnails/companysmith.webp",
+      "thumbnailType": "custom",
+      "screenshots": [
+        {
+          "src": "assets/screenshots/companysmith/01-homepage-hero.webp",
+          "caption": "Public homepage hero with live formation binder preview"
+        },
+        {
+          "src": "assets/screenshots/companysmith/02-guided-comparison.webp",
+          "caption": "Side-by-side comparison highlighting the 6-step formation workflow"
+        },
+        {
+          "src": "assets/screenshots/companysmith/03-setup-wizard.webp",
+          "caption": "Guided 6-stage setup wizard covering all 50 US states + DC"
+        }
+      ],
+      "architectureDiagram": {
+        "src": "assets/architecture/companysmith.svg",
+        "title": "System Architecture — Go + React + PostgreSQL",
+        "caption": "An edge reverse proxy routes founder, operations, and isolated preview views to a React SPA and stateless Go services backed by tenant-isolated PostgreSQL Row-Level Security and a multi-tier LLM stack."
+      }
+    },
+    {
+      "name": "treefarm",
+      "displayName": "TreeFarm",
+      "category": "GIS & Forestry SaaS",
+      "accentColor": "#22C55E",
+      "tagline": "Modular timberland underwriting, GIS mapping & regulatory platform",
+      "summary": "Multi-tenant SaaS for private timberland investors and tree-farm owners (20–5,000 acres) combining federal GIS data, crown mapping, parcel underwriting, guest sharing, and subscription billing.",
+      "highlights": [
+        "TypeScript",
+        "Go",
+        "PostGIS",
+        "React"
+      ],
+      "historyNote": "Built across 200+ commits in December 2026, evolving from a Go + React foundation into a full PostGIS underwriting suite with automated forester marketing tools.",
+      "isPrivate": true,
+      "isFork": false,
+      "isArchived": false,
+      "url": null,
+      "homepage": null,
+      "parentFullName": null,
+      "parentUrl": null,
+      "contributionBranch": null,
+      "contributionBranchUrl": null,
+      "defaultBranch": null,
+      "primaryLanguage": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "bytes": 4719766,
+          "percent": 52,
+          "color": "#3178c6"
+        },
+        {
+          "name": "Go",
+          "bytes": 4207900,
+          "percent": 46,
+          "color": "#00add8"
+        },
+        {
+          "name": "PLpgSQL",
+          "bytes": 88522,
+          "percent": 1,
+          "color": "#336791"
+        },
+        {
+          "name": "CSS",
+          "bytes": 29260,
+          "percent": 1,
+          "color": "#663399"
+        },
+        {
+          "name": "HTML",
+          "bytes": 2400,
+          "percent": 1,
+          "color": "#e34c26"
+        },
+        {
+          "name": "Dockerfile",
+          "bytes": 978,
+          "percent": 1,
+          "color": "#384d54"
+        }
+      ],
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2026-12-10T07:18:31Z",
+      "pushedAt": "2026-12-19T03:48:41Z",
+      "firstCommitDate": "2026-12-09",
+      "lastCommitDate": "2026-12-17",
+      "totalCommits": 208,
+      "activitySeries": [
+        0,
+        0,
+        2,
+        6,
+        13,
+        0,
+        0,
+        6,
+        14,
+        17,
+        33,
+        9
+      ],
+      "activityWindowLabel": "Dec–Dec 2026",
+      "milestones": [
+        {
+          "date": "2026-12-17",
+          "type": "update",
+          "message": "Active development (2026-12) — 208 commits",
+          "sha": null,
+          "url": null
+        },
+        {
+          "date": "2026-12-09",
+          "type": "init",
+          "message": "Initial repository foundation",
+          "sha": null,
+          "url": null
+        }
+      ],
+      "featuredOrder": 2,
+      "thumbnail": "assets/thumbnails/treefarm.webp",
+      "thumbnailType": "custom",
+      "screenshots": [
+        {
+          "src": "assets/screenshots/treefarm/01-canopy-crowns.webp",
+          "caption": "3,673 LiDAR-derived tree crowns mapped across 37 timber stands"
+        },
+        {
+          "src": "assets/screenshots/treefarm/02-wetlands-operability.webp",
+          "caption": "NWI wetlands & SMZ net-operability deductions clipped over aerial imagery"
+        },
+        {
+          "src": "assets/screenshots/treefarm/03-owner-package.webp",
+          "caption": "Editorial Light owner presentation package with live timber valuation"
+        }
+      ],
+      "architectureDiagram": {
+        "src": "assets/architecture/treefarm.svg",
+        "title": "3-Plane Forestry GIS & Underwriting SaaS Architecture",
+        "caption": "Three React planes (Investor Studio, Organization Management, Platform Operations) communicate through an edge WAF to stateless Go services and async workers backed by managed PostGIS, satellite imagery APIs, and public federal GIS."
+      }
+    },
+    {
+      "name": "tercel-labs",
+      "displayName": "Tercel Labs",
+      "category": "Brand & Design System",
+      "accentColor": "#F97316",
+      "tagline": "Brand identity, icon exploration gallery & Swoop Design Bible",
+      "summary": "Visual identity hub for Tercel Labs featuring an interactive icon exploration gallery, design-token showcase, and the comprehensive Swoop Brand Design Bible built with vanilla web technologies.",
+      "highlights": [
+        "Design Bible",
+        "JavaScript",
+        "Icon Gallery",
+        "Brand System"
+      ],
+      "historyNote": "Launched in December 2026 as the foundational studio brand specification and visual exploration showcase.",
+      "isPrivate": true,
+      "isFork": false,
+      "isArchived": false,
+      "url": null,
+      "homepage": null,
+      "parentFullName": null,
+      "parentUrl": null,
+      "contributionBranch": null,
+      "contributionBranchUrl": null,
+      "defaultBranch": null,
+      "primaryLanguage": "JavaScript",
+      "languages": [
+        {
+          "name": "JavaScript",
+          "bytes": 161557,
+          "percent": 67,
+          "color": "#f7df1e"
+        },
+        {
+          "name": "CSS",
+          "bytes": 40438,
+          "percent": 17,
+          "color": "#663399"
+        },
+        {
+          "name": "HTML",
+          "bytes": 39991,
+          "percent": 17,
+          "color": "#e34c26"
+        }
+      ],
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2026-12-17T19:13:24Z",
+      "pushedAt": "2026-12-17T19:54:50Z",
+      "firstCommitDate": "2026-12-17",
+      "lastCommitDate": "2026-12-17",
+      "totalCommits": 1,
+      "activitySeries": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "activityWindowLabel": "Dec–Dec 2026",
+      "milestones": [
+        {
+          "date": "2026-12-17",
+          "type": "update",
+          "message": "Active development (2026-12) — 1 commit",
+          "sha": null,
+          "url": null
+        },
+        {
+          "date": "2026-12-17",
+          "type": "init",
+          "message": "Initial repository foundation",
+          "sha": null,
+          "url": null
+        }
+      ],
+      "featuredOrder": 3,
+      "thumbnail": "assets/thumbnails/tercel-labs.webp",
+      "thumbnailType": "custom",
+      "screenshots": [
+        {
+          "src": "assets/screenshots/tercel-labs/01-icon-gallery.webp",
+          "caption": "30 bespoke vector icon marks with surface & scale toggles"
+        },
+        {
+          "src": "assets/screenshots/tercel-labs/02-brand-bible.webp",
+          "caption": "Swoop Brand Design Bible covering essence and naming architecture"
+        },
+        {
+          "src": "assets/screenshots/tercel-labs/03-logo-suite.webp",
+          "caption": "Mark construction grid, clear-space rules, and 18 production SVG lockups"
+        }
+      ],
+      "architectureDiagram": {
+        "src": "assets/architecture/tercel-labs.svg",
+        "title": "Brand Identity System & Static Asset Pipeline",
+        "caption": "Structured JS token and icon datasets power both the zero-build Icon Exploration Gallery and Swoop Brand Design Bible while build scripts emit favicons, social cards, and SVG marks."
+      }
+    },
+    {
+      "name": "LastWarCommanderHQ",
+      "displayName": "Last War Commander HQ",
+      "category": "Game Tooling & Analytics",
+      "accentColor": "#EAB308",
+      "tagline": "Real-time tactical squad optimizer & military power calculator",
+      "summary": "Real-time tactical intelligence suite, squad optimizer, and military power calculator for Last War: Survival with a 50-hero roster, authentic star and equipment progression math, survivor grids, and cloud synchronization.",
+      "highlights": [
+        "TypeScript",
+        "React",
+        "Tailwind CSS",
+        "Cloud Backend"
+      ],
+      "historyNote": "One of the most actively iterated projects with 320+ commits from August to December 2026, growing from an optimizer prototype into a full production suite with automated asset pipelines.",
+      "isPrivate": true,
+      "isFork": false,
+      "isArchived": false,
+      "url": null,
+      "homepage": null,
+      "parentFullName": null,
+      "parentUrl": null,
+      "contributionBranch": null,
+      "contributionBranchUrl": null,
+      "defaultBranch": null,
+      "primaryLanguage": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "bytes": 12023263,
+          "percent": 94,
+          "color": "#3178c6"
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 627876,
+          "percent": 5,
+          "color": "#f7df1e"
+        },
+        {
+          "name": "Python",
+          "bytes": 67052,
+          "percent": 1,
+          "color": "#3572a5"
+        },
+        {
+          "name": "HTML",
+          "bytes": 55774,
+          "percent": 1,
+          "color": "#e34c26"
+        },
+        {
+          "name": "CSS",
+          "bytes": 22519,
+          "percent": 1,
+          "color": "#663399"
+        },
+        {
+          "name": "Shell",
+          "bytes": 828,
+          "percent": 1,
+          "color": "#89e051"
+        }
+      ],
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2026-09-06T02:29:47Z",
+      "pushedAt": "2026-12-09T17:59:05Z",
+      "firstCommitDate": "2026-08-09",
+      "lastCommitDate": "2026-12-08",
+      "totalCommits": 322,
+      "activitySeries": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        19,
+        81
+      ],
+      "activityWindowLabel": "Aug–Dec 2026",
+      "milestones": [
+        {
+          "date": "2026-12-08",
+          "type": "update",
+          "message": "Active development (2026-12) — 80 commits",
+          "sha": null,
+          "url": null
+        },
+        {
+          "date": "2026-11-29",
+          "type": "update",
+          "message": "Active development (2026-11) — 20 commits",
+          "sha": null,
+          "url": null
+        },
+        {
+          "date": "2026-08-09",
+          "type": "init",
+          "message": "Initial repository foundation",
+          "sha": null,
+          "url": null
+        }
+      ],
+      "featuredOrder": 4,
+      "thumbnail": "assets/thumbnails/LastWarCommanderHQ.webp",
+      "thumbnailType": "custom",
+      "screenshots": [
+        {
+          "src": "assets/screenshots/LastWarCommanderHQ/01-landing-hero.webp",
+          "caption": "Live production landing page on Firebase Hosting"
+        },
+        {
+          "src": "assets/screenshots/LastWarCommanderHQ/02-command-pillars.webp",
+          "caption": "Three command pillars spanning R1–R3, R4/R5, and Server President"
+        },
+        {
+          "src": "assets/screenshots/LastWarCommanderHQ/03-tiers-pricing.webp",
+          "caption": "Multi-tier command plans with AI vision scan quotas"
+        }
+      ],
+      "architectureDiagram": {
+        "src": "assets/architecture/LastWarCommanderHQ.svg",
+        "title": "Serverless Tactical Engine & Cloud Sync Architecture",
+        "caption": "A static edge React SPA connects to serverless cloud functions hosting combat, optimizer, and alliance analytics engines synced with managed NoSQL storage, vision OCR, chat bots, and billing."
+      }
+    },
+    {
+      "name": "RayClayPrint",
+      "displayName": "RayClayPrint",
+      "category": "3D Graphics & WebGPU",
+      "accentColor": "#A855F7",
+      "tagline": "WebGPU SDF 3D modeling studio with a Rust geometry backend",
+      "summary": "Browser-native WebGPU SDF 3D modeling studio backed by a Rust geometry and WASM engine for watertight Marching Tetrahedra STL exports and collaborative 3D workflows.",
+      "highlights": [
+        "Rust Backend",
+        "WebGPU SDF",
+        "WASM",
+        "TypeScript"
+      ],
+      "historyNote": "Engineered in December 2026 from an initial WebGPU SDF engine and Rust geometry backend into a full browser-based 3D sculpting and watertight print-export studio.",
+      "isPrivate": true,
+      "isFork": false,
+      "isArchived": false,
+      "url": null,
+      "homepage": null,
+      "parentFullName": null,
+      "parentUrl": null,
+      "contributionBranch": null,
+      "contributionBranchUrl": null,
+      "defaultBranch": null,
+      "primaryLanguage": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "bytes": 2053585,
+          "percent": 70,
+          "color": "#3178c6"
+        },
+        {
+          "name": "Rust",
+          "bytes": 772814,
+          "percent": 26,
+          "color": "#dea584"
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 43345,
+          "percent": 1,
+          "color": "#f7df1e"
+        },
+        {
+          "name": "CSS",
+          "bytes": 23912,
+          "percent": 1,
+          "color": "#663399"
+        },
+        {
+          "name": "HTML",
+          "bytes": 20334,
+          "percent": 1,
+          "color": "#e34c26"
+        },
+        {
+          "name": "Python",
+          "bytes": 7285,
+          "percent": 1,
+          "color": "#3572a5"
+        }
+      ],
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2026-12-06T01:57:02Z",
+      "pushedAt": "2026-12-07T07:48:55Z",
+      "firstCommitDate": "2026-12-06",
+      "lastCommitDate": "2026-12-07",
+      "totalCommits": 47,
+      "activitySeries": [
+        3,
+        0,
+        1,
+        0,
+        0,
+        0,
+        4,
+        10,
+        11,
+        5,
+        8,
+        5
+      ],
+      "activityWindowLabel": "Dec–Dec 2026",
+      "milestones": [
+        {
+          "date": "2026-12-07",
+          "type": "update",
+          "message": "Active development (2026-12) — 47 commits",
+          "sha": null,
+          "url": null
+        },
+        {
+          "date": "2026-12-06",
+          "type": "init",
+          "message": "Initial repository foundation",
+          "sha": null,
+          "url": null
+        }
+      ],
+      "featuredOrder": 5,
+      "thumbnail": "assets/thumbnails/RayClayPrint.webp",
+      "thumbnailType": "custom",
+      "screenshots": [
+        {
+          "src": "assets/screenshots/RayClayPrint/01-studio-hero.webp",
+          "caption": "RayClayPrint Studio showcase for browser-native 3D sculpting"
+        },
+        {
+          "src": "assets/screenshots/RayClayPrint/02-organic-sculpting.webp",
+          "caption": "Organic clay blending, live cages, and optical gemstone cuts"
+        },
+        {
+          "src": "assets/screenshots/RayClayPrint/03-stl-printing.webp",
+          "caption": "Automated watertight binary .STL mesh verification pipeline"
+        }
+      ],
+      "architectureDiagram": {
+        "src": "assets/architecture/RayClayPrint.svg",
+        "title": "Hybrid WebGPU Compute Studio + Rust Backend",
+        "caption": "A two-stage WebGPU SDF raymarcher pairs with a Rust geometry workspace (API service, analytic SDF engine, Marching Tetrahedra STL exporter, and in-browser WASM bindings) behind TLS."
+      }
+    },
+    {
+      "name": "zook-astro",
+      "displayName": "Zook Astro",
+      "category": "3D Simulation & WebGL",
+      "accentColor": "#6366F1",
+      "tagline": "Galactic sector & star system evolution simulator in 3D",
+      "summary": "Interactive TypeScript, React Three Fiber, and Three.js astrophysics simulator featuring a 180k-star Milky Way backdrop, volumetric nebulae, procedural planetary textures, solar raytracing, and generative cosmic audio.",
+      "highlights": [
+        "React Three Fiber",
+        "Three.js",
+        "TypeScript",
+        "Web Audio"
+      ],
+      "historyNote": "Refactored in October 2026 from a single monolithic HTML experiment into a modular React Three Fiber 3D architecture, with ongoing environment automation in December 2026.",
+      "isPrivate": false,
+      "isFork": false,
+      "isArchived": false,
+      "url": "https://github.com/alcamie101/zook-astro",
+      "homepage": null,
+      "parentFullName": null,
+      "parentUrl": null,
+      "contributionBranch": null,
+      "contributionBranchUrl": null,
+      "defaultBranch": "main",
+      "primaryLanguage": "HTML",
+      "languages": [
+        {
+          "name": "HTML",
+          "bytes": 415178,
+          "percent": 57,
+          "color": "#e34c26"
+        },
+        {
+          "name": "TypeScript",
+          "bytes": 304321,
+          "percent": 42,
+          "color": "#3178c6"
+        },
+        {
+          "name": "CSS",
+          "bytes": 2683,
+          "percent": 1,
+          "color": "#663399"
+        },
+        {
+          "name": "JavaScript",
+          "bytes": 443,
+          "percent": 1,
+          "color": "#f7df1e"
+        }
+      ],
+      "stars": 0,
+      "forks": 1,
+      "createdAt": "2026-10-10T04:56:31Z",
+      "pushedAt": "2026-12-03T18:45:14Z",
+      "firstCommitDate": "2026-10-10",
+      "lastCommitDate": "2026-12-03",
+      "totalCommits": 16,
+      "activitySeries": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        14,
+        0,
+        2
+      ],
+      "activityWindowLabel": "Last 12 months",
+      "milestones": [
+        {
+          "date": "2026-12-03",
+          "type": "update",
+          "message": "chore(env): add repo-scoped.agents/environment.json setup",
+          "sha": "8963a06",
+          "url": "https://github.com/alcamie101/zook-astro/commit/8963a0696f37b7c8f79d72e630e9dda2887eeab1"
+        },
+        {
+          "date": "2026-10-15",
+          "type": "refactor",
+          "message": "refactor: convert 3D viewports and showcase to React Three Fiber (R3F)",
+          "sha": "866f41a",
+          "url": "https://github.com/alcamie101/zook-astro/commit/866f41ae43ab72bd7a5c49a22c7332a30b056bb4"
+        },
+        {
+          "date": "2026-10-15",
+          "type": "feat",
+          "message": "feat: apply Modern Web Guidance best practices across WebGL lifecycle, View Transitions, accessibility, and…",
+          "sha": "734872d",
+          "url": "https://github.com/alcamie101/zook-astro/commit/734872d194c80393e1acfc5542b46e65de4cb2bc"
+        },
+        {
+          "date": "2026-10-10",
+          "type": "feat",
+          "message": "feat: upgrade Astro Architect 3D galaxy to ultra-dense 140k fine pinpoint Milky Way backdrop with star…",
+          "sha": "d03e9d4",
+          "url": "https://github.com/alcamie101/zook-astro/commit/d03e9d44ecd3d47a7bc6f07d3b7c9506f458bec7"
+        },
+        {
+          "date": "2026-10-10",
+          "type": "feat",
+          "message": "feat: replace static drone with generative cosmic ambient soundscape and spatial reverb",
+          "sha": "1a36a47",
+          "url": "https://github.com/alcamie101/zook-astro/commit/1a36a47450a780ab394dc83afbf14cd8fd20601c"
+        },
+        {
+          "date": "2026-10-10",
+          "type": "init",
+          "message": "Initial commit: Galactic Sector Simulator with 3D Circumstellar View, procedural planetary textures, solar…",
+          "sha": "ae303e1",
+          "url": "https://github.com/alcamie101/zook-astro/commit/ae303e1f3b4793fb360bd18650105705e61d5555"
+        }
+      ],
+      "featuredOrder": 6,
+      "thumbnail": "assets/thumbnails/zook-astro.webp",
+      "thumbnailType": "custom",
+      "screenshots": [
+        {
+          "src": "assets/screenshots/zook-astro/01-mission-control.webp",
+          "caption": "Mission Control launcher for the 3D Sector Sim & Astro-Architect"
+        },
+        {
+          "src": "assets/screenshots/zook-astro/02-3d-sector-sim.webp",
+          "caption": "Live 3D galactic sector with HR diagram, evolution scrub, and Planet B inspector"
+        },
+        {
+          "src": "assets/screenshots/zook-astro/03-astro-architect.webp",
+          "caption": "3D System Orrery and Stellaris initializer editor for the Sol system"
+        }
+      ],
+      "architectureDiagram": {
+        "src": "assets/architecture/zook-astro.svg",
+        "title": "3D Astrophysics Simulation & R3F Rendering Pipeline",
+        "caption": "Seeded procedural generation feeds Morgan-Keenan classification and ZAMS evolutionary tracks into dual React Three Fiber 3D viewports paired with a generative Web Audio soundscape."
+      }
+    },
+    {
+      "name": "polling-app",
+      "displayName": "Polling App",
+      "category": "Web App & Data Viz",
+      "accentColor": "#3B82F6",
+      "tagline": "Interactive US election polling dashboard & state map",
+      "summary": "TypeScript and React dashboard exploring US state-level polling datasets with custom state geometry utilities, interactive map visualization, and lightweight testing environment documentation.",
+      "highlights": [
+        "TypeScript",
+        "React",
+        "US State Map",
+        "Data Viz"
+      ],
+      "historyNote": "Published in November 2024 as a focused prototype around US state polling visualization and dashboard components.",
+      "isPrivate": false,
+      "isFork": false,
+      "isArchived": false,
+      "url": "https://github.com/alcamie101/polling-app",
+      "homepage": null,
+      "parentFullName": null,
+      "parentUrl": null,
+      "contributionBranch": null,
+      "contributionBranchUrl": null,
+      "defaultBranch": "main",
+      "primaryLanguage": "TypeScript",
+      "languages": [
+        {
+          "name": "TypeScript",
+          "bytes": 11359,
+          "percent": 100,
+          "color": "#3178c6"
+        }
+      ],
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2024-11-02T03:43:37Z",
+      "pushedAt": "2024-11-02T03:47:41Z",
+      "firstCommitDate": "2024-11-02",
+      "lastCommitDate": "2024-11-02",
+      "totalCommits": 1,
+      "activitySeries": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "activityWindowLabel": "Nov–Nov 2024",
+      "milestones": [
+        {
+          "date": "2024-11-02",
+          "type": "update",
+          "message": "initial code commit",
+          "sha": "ef887e5",
+          "url": "https://github.com/alcamie101/polling-app/commit/ef887e57c631a037cd9896a938c2802cf8900773"
+        }
+      ],
+      "featuredOrder": 7,
+      "thumbnail": "assets/thumbnails/polling-app.webp",
+      "thumbnailType": "custom",
+      "screenshots": [],
+      "architectureDiagram": {
+        "src": "assets/architecture/polling-app.svg",
+        "title": "Client-Side US Election Polling Component Flow",
+        "caption": "Three modular TypeScript files separate population-weighted polling simulation (state-data-utils.ts), React dashboard orchestration, and SVG US map rendering."
+      }
+    },
+    {
+      "name": "servicenow-mid-ecs-deployment",
+      "displayName": "ServiceNow MID on AWS ECS",
+      "category": "Cloud & DevOps",
+      "accentColor": "#FB923C",
+      "tagline": "Automated ServiceNow MID Server deployment to AWS ECS",
+      "summary": "Python, Terraform, and Docker automation toolkit for provisioning and operating ServiceNow MID Servers on AWS ECS with SSM Parameter Store secrets, multi-environment config, and GitHub Actions CI/CD.",
+      "highlights": [
+        "Python",
+        "Terraform",
+        "AWS ECS",
+        "GitHub Actions"
+      ],
+      "historyNote": "Iterated in October 2024 across 14 commits adding baseline IaC, multi-environment CI/CD workflows, updated Python dependencies, and AWS SSO setup guides.",
+      "isPrivate": false,
+      "isFork": false,
+      "isArchived": false,
+      "url": "https://github.com/alcamie101/servicenow-mid-ecs-deployment",
+      "homepage": null,
+      "parentFullName": null,
+      "parentUrl": null,
+      "contributionBranch": null,
+      "contributionBranchUrl": null,
+      "defaultBranch": "main",
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 47715,
+          "percent": 91,
+          "color": "#3572a5"
+        },
+        {
+          "name": "HCL",
+          "bytes": 4984,
+          "percent": 9,
+          "color": "#844fba"
+        }
+      ],
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2024-10-13T01:33:16Z",
+      "pushedAt": "2024-10-17T15:53:31Z",
+      "firstCommitDate": "2024-10-13",
+      "lastCommitDate": "2024-10-17",
+      "totalCommits": 14,
+      "activitySeries": [
+        7,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        5
+      ],
+      "activityWindowLabel": "Oct–Oct 2024",
+      "milestones": [
+        {
+          "date": "2024-10-17",
+          "type": "update",
+          "message": "Updated AWS SSO instructions in the setup.md",
+          "sha": "9cca52f",
+          "url": "https://github.com/alcamie101/servicenow-mid-ecs-deployment/commit/9cca52f57e0438716721453151705f209b9b86d2"
+        },
+        {
+          "date": "2024-10-17",
+          "type": "update",
+          "message": "fixed asyncio version in requirements.txt",
+          "sha": "5144f23",
+          "url": "https://github.com/alcamie101/servicenow-mid-ecs-deployment/commit/5144f239ab417b4badf1f9f9091a4c0246bd34e1"
+        },
+        {
+          "date": "2024-10-17",
+          "type": "update",
+          "message": "Updated ALL python libs to their latest.",
+          "sha": "9d54f4c",
+          "url": "https://github.com/alcamie101/servicenow-mid-ecs-deployment/commit/9d54f4c8eed2ee06e25216f659bef0c6f8f6ca7d"
+        },
+        {
+          "date": "2024-10-17",
+          "type": "update",
+          "message": "Updated requirements.txt to install the latest versions",
+          "sha": "5d79439",
+          "url": "https://github.com/alcamie101/servicenow-mid-ecs-deployment/commit/5d79439bb6172f7aa32890d6b4cc7497c240ec1e"
+        },
+        {
+          "date": "2024-10-17",
+          "type": "update",
+          "message": "updated git repo URL",
+          "sha": "fed5424",
+          "url": "https://github.com/alcamie101/servicenow-mid-ecs-deployment/commit/fed5424ee750eff4e14fcda092ab9d77eb05cc3f"
+        },
+        {
+          "date": "2024-10-13",
+          "type": "init",
+          "message": "first commit",
+          "sha": "9108084",
+          "url": "https://github.com/alcamie101/servicenow-mid-ecs-deployment/commit/9108084998cf9e1ff720c198ce7e062a56bb0add"
+        }
+      ],
+      "featuredOrder": 8,
+      "thumbnail": "assets/thumbnails/servicenow-mid-ecs-deployment.webp",
+      "thumbnailType": "custom",
+      "screenshots": [],
+      "architectureDiagram": {
+        "src": "assets/architecture/servicenow-mid-ecs-deployment.svg",
+        "title": "AWS ECS + Terraform + Python Deployment Pipeline",
+        "caption": "GitHub Actions and Python boto3 scripts orchestrate Terraform IaC, IAM roles, and encrypted SSM secrets to run containerized ServiceNow MID Servers on Amazon ECS."
+      }
+    },
+    {
+      "name": "ansible-nmcli",
+      "displayName": "ansible-nmcli",
+      "category": "Infrastructure & Automation",
+      "accentColor": "#EF4444",
+      "tagline": "Ansible module for configuring Linux networking via nmcli",
+      "summary": "Early open-source Ansible module written in Python enabling declarative NetworkManager connection management through the nmcli interface, earning 6 stars and 4 forks from the community.",
+      "highlights": [
+        "Python",
+        "Ansible",
+        "NetworkManager",
+        "GPLv3"
+      ],
+      "historyNote": "Authored in May 2015 during Red Hat/Ansible module development, establishing the earliest original open-source automation project in the account.",
+      "isPrivate": false,
+      "isFork": false,
+      "isArchived": false,
+      "url": "https://github.com/alcamie101/ansible-nmcli",
+      "homepage": null,
+      "parentFullName": null,
+      "parentUrl": null,
+      "contributionBranch": null,
+      "contributionBranchUrl": null,
+      "defaultBranch": "master",
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 54384,
+          "percent": 100,
+          "color": "#3572a5"
+        }
+      ],
+      "stars": 6,
+      "forks": 4,
+      "createdAt": "2015-05-04T00:17:47Z",
+      "pushedAt": "2020-03-06T19:03:57Z",
+      "firstCommitDate": "2015-05-03",
+      "lastCommitDate": "2015-05-12",
+      "totalCommits": 10,
+      "activitySeries": [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        7,
+        1
+      ],
+      "activityWindowLabel": "May–May 2015",
+      "milestones": [
+        {
+          "date": "2015-05-12",
+          "type": "update",
+          "message": "Updated README with examples. Updated create_connections to start to",
+          "sha": "b3936fa",
+          "url": "https://github.com/alcamie101/ansible-nmcli/commit/b3936faaedd4c0ab7f091806460253eff508e816"
+        },
+        {
+          "date": "2015-05-11",
+          "type": "update",
+          "message": "Ok, one more doc tweak. Where's a decent markdown ide when you want one?",
+          "sha": "ed0d764",
+          "url": "https://github.com/alcamie101/ansible-nmcli/commit/ed0d76489bff128a72c835cc2a664ce21356557b"
+        },
+        {
+          "date": "2015-05-11",
+          "type": "update",
+          "message": "Final Doc tweaks for now.",
+          "sha": "7b92744",
+          "url": "https://github.com/alcamie101/ansible-nmcli/commit/7b92744bc769c8a560d78a7033593665f5de4143"
+        },
+        {
+          "date": "2015-05-11",
+          "type": "update",
+          "message": "fixed commenting in TOC",
+          "sha": "145ab4a",
+          "url": "https://github.com/alcamie101/ansible-nmcli/commit/145ab4a14c92806a07c31b966b0584c5d9742cf6"
+        },
+        {
+          "date": "2015-05-11",
+          "type": "update",
+          "message": "Added TOC and reformatted README.md",
+          "sha": "5778480",
+          "url": "https://github.com/alcamie101/ansible-nmcli/commit/5778480579950917e3f6d3e64849d6382ca3beb2"
+        },
+        {
+          "date": "2015-05-03",
+          "type": "init",
+          "message": "initial commit",
+          "sha": "cb9c65a",
+          "url": "https://github.com/alcamie101/ansible-nmcli/commit/cb9c65a052db61e417ee379ce662abf4d63e4a6f"
+        }
+      ],
+      "featuredOrder": 9,
+      "thumbnail": "assets/thumbnails/ansible-nmcli.webp",
+      "thumbnailType": "custom",
+      "screenshots": [],
+      "architectureDiagram": {
+        "src": "assets/architecture/ansible-nmcli.svg",
+        "title": "Ansible Control Node → Linux NetworkManager Architecture",
+        "caption": "Playbooks ship library/nmcli.py over SSH to managed Linux hosts, where AnsibleModule drives /usr/bin/nmcli over D-Bus to configure kernel network interfaces idempotently."
+      }
+    },
+    {
+      "name": "ansible-modules-extras",
+      "displayName": "ansible-modules-extras (nmcli)",
+      "category": "Infrastructure & Automation",
+      "accentColor": "#F43F5E",
+      "tagline": "Upstream NetworkManager (nmcli) module contribution to Ansible",
+      "summary": "Upstream fork of Ansible's official extra modules repository containing Chris Long's May 2015 NetworkManager (nmcli) module contribution on the NetworkManager branch.",
+      "highlights": [
+        "Python",
+        "Ansible",
+        "NetworkManager",
+        "Upstream PR"
+      ],
+      "historyNote": "Includes 3 commits on the NetworkManager branch (May 12–14, 2015) implementing the nmcli module and addressing Ansible maintainer review comments.",
+      "isPrivate": false,
+      "isFork": true,
+      "isArchived": false,
+      "url": "https://github.com/alcamie101/ansible-modules-extras",
+      "homepage": null,
+      "parentFullName": "ansible/ansible-modules-extras",
+      "parentUrl": "https://github.com/ansible/ansible-modules-extras",
+      "contributionBranch": "NetworkManager",
+      "contributionBranchUrl": "https://github.com/alcamie101/ansible-modules-extras/tree/NetworkManager",
+      "defaultBranch": "devel",
+      "primaryLanguage": "Python",
+      "languages": [
+        {
+          "name": "Python",
+          "bytes": 1316066,
+          "percent": 99,
+          "color": "#3572a5"
+        },
+        {
+          "name": "PowerShell",
+          "bytes": 9307,
+          "percent": 1,
+          "color": "#012456"
+        }
+      ],
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2015-05-12T01:19:19Z",
+      "pushedAt": "2015-05-14T15:09:49Z",
+      "firstCommitDate": "2015-05-12",
+      "lastCommitDate": "2015-05-14",
+      "totalCommits": 3,
+      "activitySeries": [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      "activityWindowLabel": "May–May 2015",
+      "milestones": [
+        {
+          "date": "2015-05-14",
+          "type": "update",
+          "message": "Fixed descriptions to all be lists",
+          "sha": "08a3fa0",
+          "url": "https://github.com/alcamie101/ansible-modules-extras/commit/08a3fa0620697041b109f90c46b52fce295b2077"
+        },
+        {
+          "date": "2015-05-14",
+          "type": "update",
+          "message": "Updated as per bcoca's comments",
+          "sha": "8781bf8",
+          "url": "https://github.com/alcamie101/ansible-modules-extras/commit/8781bf828104876426f999994db210e3c0eb1c48"
+        },
+        {
+          "date": "2015-05-12",
+          "type": "init",
+          "message": "Initial commit of nmcli: NetworkManager module. Currently supports",
+          "sha": "9b32a5d",
+          "url": "https://github.com/alcamie101/ansible-modules-extras/commit/9b32a5d8bf345b7cee3609573c0ebcdba69f8b2f"
+        }
+      ],
+      "featuredOrder": null,
+      "thumbnail": "assets/thumbnails/ansible-modules-extras.webp",
+      "thumbnailType": "custom",
+      "screenshots": [],
+      "architectureDiagram": {
+        "src": "assets/architecture/ansible-modules-extras.svg",
+        "title": "Upstream Ansible Module Contribution & Review Flow",
+        "caption": "Traces how the standalone ansible-nmcli prototype was adapted into Ansible Extras module spec on the NetworkManager branch, reviewed by maintainers, validated in CI, and targeted at official Ansible."
+      }
+    }
+  ]
+}

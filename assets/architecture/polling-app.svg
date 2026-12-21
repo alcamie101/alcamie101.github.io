@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Polling App — Component &amp; Data Architecture architecture diagram">
+  <defs>
+    <radialGradient id="g1-pa" cx="16%" cy="14%" r="58%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0B101B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2-pa" cx="86%" cy="88%" r="54%">
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0B101B" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-pa" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94A3B8" stroke-opacity="0.065" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1" fill="#94A3B8" fill-opacity="0.18"/>
+    </pattern>
+    <marker id="arr-pa" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#3B82F6"/>
+    </marker>
+    <marker id="arr2-pa" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#EF4444"/>
+    </marker>
+    <marker id="arrm-pa" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#94A3B8"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="675" fill="#0B101B"/>
+  <rect width="1200" height="675" fill="url(#grid-pa)"/>
+  <rect width="1200" height="675" fill="url(#g1-pa)"/>
+  <rect width="1200" height="675" fill="url(#g2-pa)"/>
+
+  <!-- Outer frame -->
+  <rect x="20" y="20" width="1160" height="635" rx="16" fill="none" stroke="#94A3B8" stroke-opacity="0.18" stroke-width="1.25"/>
+
+  <!-- Header -->
+  <rect x="44" y="42" width="5" height="44" rx="2.5" fill="#3B82F6"/>
+  <text x="62" y="61" fill="#F8FAFC" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="21" font-weight="700" letter-spacing="-0.3">Polling App — Component &amp; Data Architecture</text>
+  <text x="62" y="81" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="12.5" font-weight="500">Lightweight client-side US election polling simulator &amp; interactive state map</text>
+
+  <g transform="translate(1156, 50)">
+    <rect x="-177.79999999999998" y="0" width="177.79999999999998" height="28" rx="14" fill="#0F172A" fill-opacity="0.9" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="-88.89999999999999" y="18" text-anchor="middle" fill="#3B82F6" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600" letter-spacing="0.6">TYPESCRIPT · REACT</text>
+  </g>
+
+  <line x1="44" y1="100" x2="1156" y2="100" stroke="#94A3B8" stroke-opacity="0.14" stroke-width="1"/>
+
+  
+  <g>
+    <rect x="56" y="158" width="320" height="404" rx="12" fill="#0F172A" fill-opacity="0.72" stroke="#3B82F6" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="70" y1="158" x2="152" y2="158" stroke="#3B82F6" stroke-opacity="0.85" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="70" y="180" fill="#3B82F6" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="600" letter-spacing="0.8">STATISTICAL MODEL LAYER</text>
+  </g>
+  <g>
+    <rect x="82" y="218" width="268" height="96" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#3B82F6" stroke-opacity="0.68" stroke-width="1.6"/>
+    <rect x="82" y="227" width="3" height="78" rx="1.5" fill="#3B82F6" fill-opacity="0.88"/>
+    <text x="216" y="241" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">state-data-utils.ts</text>
+    <text x="216" y="257" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">statePopulations (50 US states)</text><text x="216" y="271" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">regionalBaselines (demMin/Max)</text>
+  </g>
+  <g>
+    <rect x="82" y="344" width="268" height="86" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#34D399" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="82" y="353" width="3" height="68" rx="1.5" fill="#34D399" fill-opacity="0.88"/>
+    <text x="216" y="367" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">calculateStateSampleSize()</text>
+    <text x="216" y="383" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Population-weighted sample sizing</text>
+  </g>
+  <g>
+    <rect x="82" y="456" width="268" height="80" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#EF4444" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="82" y="465" width="3" height="62" rx="1.5" fill="#EF4444" fill-opacity="0.88"/>
+    <text x="216" y="479" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">generateStatePolling()</text>
+    <text x="216" y="495" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Synthesizes dem / rep / margin</text>
+  </g>
+  <g>
+    <rect x="440" y="158" width="320" height="404" rx="12" fill="#0F172A" fill-opacity="0.72" stroke="#A855F7" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="454" y1="158" x2="536" y2="158" stroke="#A855F7" stroke-opacity="0.85" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="454" y="180" fill="#A855F7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="600" letter-spacing="0.8">STATE ORCHESTRATOR</text>
+  </g>
+  <g>
+    <rect x="466" y="224" width="268" height="120" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#A855F7" stroke-opacity="0.68" stroke-width="1.6"/>
+    <rect x="466" y="233" width="3" height="102" rx="1.5" fill="#A855F7" fill-opacity="0.88"/>
+    <text x="600" y="247" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">election-dashboard.tsx</text>
+    <text x="600" y="263" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">React useState&lt;PollData[]&gt;</text><text x="600" y="277" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">generateTestData() action</text><text x="600" y="291" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">National &amp; margin aggregation</text>
+  </g>
+  <g>
+    <rect x="466" y="384" width="268" height="134" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#3B82F6" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="466" y="393" width="3" height="116" rx="1.5" fill="#3B82F6" fill-opacity="0.88"/>
+    <text x="600" y="407" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">PollData Contract</text>
+    <text x="600" y="423" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">state · stateName · region</text><text x="600" y="437" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">sampleSize · democrat</text><text x="600" y="451" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">republican · margin</text>
+  </g>
+  <g>
+    <rect x="824" y="158" width="320" height="404" rx="12" fill="#0F172A" fill-opacity="0.72" stroke="#EF4444" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="838" y1="158" x2="920" y2="158" stroke="#EF4444" stroke-opacity="0.85" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="838" y="180" fill="#EF4444" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="600" letter-spacing="0.8">VISUALIZATION LAYER</text>
+  </g>
+  <g>
+    <rect x="850" y="224" width="268" height="132" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#EF4444" stroke-opacity="0.68" stroke-width="1.6"/>
+    <rect x="850" y="233" width="3" height="114" rx="1.5" fill="#EF4444" fill-opacity="0.88"/>
+    <text x="984" y="247" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">us-state-map.ts</text>
+    <text x="984" y="263" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">&lt;StateMap /&gt; component</text><text x="984" y="277" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Interactive US SVG geometry</text><text x="984" y="291" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Color scale by polling margin</text>
+  </g>
+  <g>
+    <rect x="850" y="396" width="268" height="122" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#3B82F6" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="850" y="405" width="3" height="104" rx="1.5" fill="#3B82F6" fill-opacity="0.88"/>
+    <text x="984" y="419" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Dashboard Controls</text>
+    <text x="984" y="435" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Regenerate polls trigger</text><text x="984" y="449" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Blue/Red lean summary cards</text><text x="984" y="463" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">setup-tedting-environment.md</text>
+  </g><path d="M 350 266 L 466 266" fill="none" stroke="#3B82F6" stroke-opacity="0.85" stroke-width="1.6" marker-end="url(#arr-pa)"/>
+  <g>
+    <rect x="373.1" y="239" width="69.80000000000001" height="18" rx="9" fill="#0B101B" fill-opacity="0.95" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="408" y="251.5" text-anchor="middle" fill="#3B82F6" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600">baselines</text>
+  </g><path d="M 350 388 L 466 300" fill="none" stroke="#64748B" stroke-opacity="0.68" stroke-width="1.6" marker-end="url(#arrm-pa)"/><path d="M 350 496 L 466 320" fill="none" stroke="#EF4444" stroke-opacity="0.85" stroke-width="1.6" marker-end="url(#arr2-pa)"/>
+  <g>
+    <rect x="385.5" y="403" width="45" height="18" rx="9" fill="#0B101B" fill-opacity="0.95" stroke="#EF4444" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="408" y="415.5" text-anchor="middle" fill="#EF4444" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600">polls</text>
+  </g><path d="M 734 284 L 850 284" fill="none" stroke="#EF4444" stroke-opacity="0.85" stroke-width="1.6" marker-end="url(#arr2-pa)"/>
+  <g>
+    <rect x="769.5" y="259" width="45" height="18" rx="9" fill="#0B101B" fill-opacity="0.95" stroke="#EF4444" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="792" y="271.5" text-anchor="middle" fill="#EF4444" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600">props</text>
+  </g><path d="M 734 452 L 850 452" fill="none" stroke="#3B82F6" stroke-opacity="0.85" stroke-width="1.6" marker-end="url(#arr-pa)"/>
+  <g>
+    <rect x="769.5" y="427" width="45" height="18" rx="9" fill="#0B101B" fill-opacity="0.95" stroke="#3B82F6" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="792" y="439.5" text-anchor="middle" fill="#3B82F6" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600">state</text>
+  </g>
+
+  <!-- Footer watermark bar -->
+  <text x="44" y="636" fill="#64748B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" letter-spacing="0.4">ALCAMIE101.GITHUB.IO · SYSTEM ARCHITECTURE BLUEPRINT</text>
+  <text x="1156" y="636" text-anchor="end" fill="#64748B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" letter-spacing="0.4">16:9 VECTOR DIAGRAM</text>
+</svg>

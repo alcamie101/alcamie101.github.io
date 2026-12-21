@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="ServiceNow MID on AWS ECS — Infra Architecture architecture diagram">
+  <defs>
+    <radialGradient id="g1-sn" cx="16%" cy="14%" r="58%">
+      <stop offset="0%" stop-color="#FB923C" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0B101B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2-sn" cx="86%" cy="88%" r="54%">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0B101B" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-sn" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94A3B8" stroke-opacity="0.065" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1" fill="#94A3B8" fill-opacity="0.18"/>
+    </pattern>
+    <marker id="arr-sn" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#FB923C"/>
+    </marker>
+    <marker id="arr2-sn" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#14B8A6"/>
+    </marker>
+    <marker id="arrm-sn" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#94A3B8"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="675" fill="#0B101B"/>
+  <rect width="1200" height="675" fill="url(#grid-sn)"/>
+  <rect width="1200" height="675" fill="url(#g1-sn)"/>
+  <rect width="1200" height="675" fill="url(#g2-sn)"/>
+
+  <!-- Outer frame -->
+  <rect x="20" y="20" width="1160" height="635" rx="16" fill="none" stroke="#94A3B8" stroke-opacity="0.18" stroke-width="1.25"/>
+
+  <!-- Header -->
+  <rect x="44" y="42" width="5" height="44" rx="2.5" fill="#FB923C"/>
+  <text x="62" y="61" fill="#F8FAFC" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="21" font-weight="700" letter-spacing="-0.3">ServiceNow MID on AWS ECS — Infra Architecture</text>
+  <text x="62" y="81" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="12.5" font-weight="500">Automated container deployment via Python CLI, Terraform IaC, SSM &amp; GitHub Actions</text>
+
+  <g transform="translate(1156, 50)">
+    <rect x="-258.79999999999995" y="0" width="258.79999999999995" height="28" rx="14" fill="#0F172A" fill-opacity="0.9" stroke="#FB923C" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="-129.39999999999998" y="18" text-anchor="middle" fill="#FB923C" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600" letter-spacing="0.6">PYTHON · TERRAFORM · AWS ECS</text>
+  </g>
+
+  <line x1="44" y1="100" x2="1156" y2="100" stroke="#94A3B8" stroke-opacity="0.14" stroke-width="1"/>
+
+  
+  <g>
+    <rect x="44" y="128" width="276" height="468" rx="12" fill="#0F172A" fill-opacity="0.72" stroke="#FB923C" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="58" y1="128" x2="140" y2="128" stroke="#FB923C" stroke-opacity="0.85" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="58" y="150" fill="#FB923C" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="600" letter-spacing="0.8">CI/CD &amp; AUTOMATION CLI</text>
+  </g>
+  <g>
+    <rect x="64" y="174" width="236" height="78" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#FB923C" stroke-opacity="0.68" stroke-width="1.6"/>
+    <rect x="64" y="183" width="3" height="60" rx="1.5" fill="#FB923C" fill-opacity="0.88"/>
+    <text x="182" y="197" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">GitHub Actions CI/CD</text>
+    <text x="182" y="213" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Multi-env pipeline + pytest suite</text>
+  </g>
+  <g>
+    <rect x="64" y="276" width="236" height="98" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#FB923C" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="64" y="285" width="3" height="80" rx="1.5" fill="#FB923C" fill-opacity="0.88"/>
+    <text x="182" y="299" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">src/scripts/ CLI</text>
+    <text x="182" y="315" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">setup_params.py · build.py</text><text x="182" y="329" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">deploy.py · rollback.py</text>
+  </g>
+  <g>
+    <rect x="64" y="398" width="236" height="86" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#14B8A6" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="64" y="407" width="3" height="68" rx="1.5" fill="#14B8A6" fill-opacity="0.88"/>
+    <text x="182" y="421" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">src/deployment/</text>
+    <text x="182" y="437" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">mid_server.py</text><text x="182" y="451" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">parameter_store.py</text>
+  </g>
+  <g>
+    <rect x="64" y="504" width="236" height="70" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#38BDF8" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="64" y="513" width="3" height="52" rx="1.5" fill="#38BDF8" fill-opacity="0.88"/>
+    <text x="182" y="527" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">docker/Dockerfile</text>
+    <text x="182" y="543" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">MID Server container image</text>
+  </g>
+  <g>
+    <rect x="356" y="128" width="264" height="468" rx="12" fill="#0F172A" fill-opacity="0.72" stroke="#A855F7" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="370" y1="128" x2="452" y2="128" stroke="#A855F7" stroke-opacity="0.85" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="370" y="150" fill="#A855F7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="600" letter-spacing="0.8">INFRASTRUCTURE AS CODE</text>
+  </g>
+  <g>
+    <rect x="376" y="184" width="224" height="118" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#A855F7" stroke-opacity="0.68" stroke-width="1.6"/>
+    <rect x="376" y="193" width="3" height="100" rx="1.5" fill="#A855F7" fill-opacity="0.88"/>
+    <text x="488" y="207" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">terraform/</text>
+    <text x="488" y="223" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">main.tf · ecs.tf</text><text x="488" y="237" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">variables.tf · outputs.tf</text><text x="488" y="251" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">AWS ECS task &amp; service</text>
+  </g>
+  <g>
+    <rect x="376" y="336" width="224" height="96" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#FB923C" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="376" y="345" width="3" height="78" rx="1.5" fill="#FB923C" fill-opacity="0.88"/>
+    <text x="488" y="359" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Environment Vars</text>
+    <text x="488" y="375" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">dev.tfvars · stage.tfvars</text><text x="488" y="389" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">prod.tfvars</text>
+  </g>
+  <g>
+    <rect x="376" y="466" width="224" height="98" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#14B8A6" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="376" y="475" width="3" height="80" rx="1.5" fill="#14B8A6" fill-opacity="0.88"/>
+    <text x="488" y="489" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">src/aws_utils/ (boto3)</text>
+    <text x="488" y="505" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">ec2.py · ecs.py</text><text x="488" y="519" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">iam.py · ssm.py</text>
+  </g>
+  <g>
+    <rect x="656" y="128" width="304" height="468" rx="12" fill="#0F172A" fill-opacity="0.72" stroke="#14B8A6" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="670" y1="128" x2="752" y2="128" stroke="#14B8A6" stroke-opacity="0.85" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="670" y="150" fill="#14B8A6" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="600" letter-spacing="0.8">AWS CLOUD ENVIRONMENT</text>
+  </g>
+  <g>
+    <rect x="676" y="178" width="264" height="78" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#F59E0B" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="676" y="187" width="3" height="60" rx="1.5" fill="#F59E0B" fill-opacity="0.88"/>
+    <text x="808" y="201" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">IAM Roles &amp; Policies</text>
+    <text x="808" y="217" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Task &amp; execution least privilege</text>
+  </g>
+  <g>
+    <rect x="676" y="278" width="264" height="82" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#FB923C" stroke-opacity="0.68" stroke-width="1.6"/>
+    <rect x="676" y="287" width="3" height="64" rx="1.5" fill="#FB923C" fill-opacity="0.88"/>
+    <text x="808" y="301" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">SSM Parameter Store</text>
+    <text x="808" y="317" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Encrypted MID credentials</text><text x="808" y="331" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Instance URL &amp; secrets</text>
+  </g>
+  <g>
+    <rect x="676" y="384" width="264" height="114" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#14B8A6" stroke-opacity="0.68" stroke-width="1.6"/>
+    <rect x="676" y="393" width="3" height="96" rx="1.5" fill="#14B8A6" fill-opacity="0.88"/>
+    <text x="808" y="407" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Amazon ECS Cluster</text>
+    <text x="808" y="423" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">ServiceNow MID Server tasks</text><text x="808" y="437" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Auto-managed containers</text><text x="808" y="451" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">CloudWatch logs &amp; health</text>
+  </g>
+  <g>
+    <rect x="676" y="520" width="264" height="54" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#38BDF8" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="676" y="529" width="3" height="36" rx="1.5" fill="#38BDF8" fill-opacity="0.88"/>
+    <text x="808" y="543" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Container Registry / Host</text>
+    <text x="808" y="559" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Image pull on deploy</text>
+  </g>
+  <g>
+    <rect x="996" y="128" width="160" height="468" rx="12" fill="#0F172A" fill-opacity="0.72" stroke="#34D399" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="1010" y1="128" x2="1092" y2="128" stroke="#34D399" stroke-opacity="0.85" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="1010" y="150" fill="#34D399" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="600" letter-spacing="0.8">TARGET SAAS</text>
+  </g>
+  <g>
+    <rect x="1012" y="344" width="128" height="164" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#34D399" stroke-opacity="0.68" stroke-width="1.6"/>
+    <rect x="1012" y="353" width="3" height="146" rx="1.5" fill="#34D399" fill-opacity="0.88"/>
+    <text x="1076" y="367" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">ServiceNow</text>
+    <text x="1076" y="383" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Instance API</text><text x="1076" y="397" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">ECC Queue</text><text x="1076" y="411" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">MID Heartbeat</text><text x="1076" y="425" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Discovery Jobs</text>
+  </g><path d="M 182 252 L 182 276" fill="none" stroke="#FB923C" stroke-opacity="0.85" stroke-width="1.6" marker-end="url(#arr-sn)"/><path d="M 300 324 L 376 244" fill="none" stroke="#FB923C" stroke-opacity="0.85" stroke-width="1.6" marker-end="url(#arr-sn)"/>
+  <g>
+    <rect x="300" y="255" width="76" height="18" rx="9" fill="#0B101B" fill-opacity="0.95" stroke="#FB923C" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="338" y="267.5" text-anchor="middle" fill="#FB923C" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600">plan/apply</text>
+  </g><path d="M 300 440 L 376 510" fill="none" stroke="#14B8A6" stroke-opacity="0.85" stroke-width="1.6" marker-end="url(#arr2-sn)"/><path d="M 600 242 L 676 218" fill="none" stroke="#FB923C" stroke-opacity="0.85" stroke-width="1.6" marker-end="url(#arr-sn)"/>
+  <g>
+    <rect x="618" y="203" width="40" height="18" rx="9" fill="#0B101B" fill-opacity="0.95" stroke="#FB923C" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="638" y="215.5" text-anchor="middle" fill="#FB923C" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600">IAM</text>
+  </g><path d="M 600 264 L 676 420" fill="none" stroke="#FB923C" stroke-opacity="0.85" stroke-width="1.6" marker-end="url(#arr-sn)"/>
+  <g>
+    <rect x="618" y="347" width="40" height="18" rx="9" fill="#0B101B" fill-opacity="0.95" stroke="#FB923C" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="638" y="359.5" text-anchor="middle" fill="#FB923C" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600">ECS</text>
+  </g><path d="M 600 512 L 676 320" fill="none" stroke="#14B8A6" stroke-opacity="0.85" stroke-width="1.6" marker-end="url(#arr2-sn)"/>
+  <g>
+    <rect x="618" y="411" width="40" height="18" rx="9" fill="#0B101B" fill-opacity="0.95" stroke="#14B8A6" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="638" y="423.5" text-anchor="middle" fill="#14B8A6" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600">SSM</text>
+  </g><path d="M 808 360 L 808 384" fill="none" stroke="#64748B" stroke-opacity="0.68" stroke-width="1.6" marker-end="url(#arrm-sn)"/><path d="M 940 440 L 1012 426" fill="none" stroke="#FB923C" stroke-opacity="0.85" stroke-width="1.6" marker-end="url(#arr-sn)"/>
+  <g>
+    <rect x="953.5" y="403" width="45" height="18" rx="9" fill="#0B101B" fill-opacity="0.95" stroke="#FB923C" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="976" y="415.5" text-anchor="middle" fill="#FB923C" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600">HTTPS</text>
+  </g>
+
+  <!-- Footer watermark bar -->
+  <text x="44" y="636" fill="#64748B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" letter-spacing="0.4">ALCAMIE101.GITHUB.IO · SYSTEM ARCHITECTURE BLUEPRINT</text>
+  <text x="1156" y="636" text-anchor="end" fill="#64748B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" letter-spacing="0.4">16:9 VECTOR DIAGRAM</text>
+</svg>

@@ -1,0 +1,190 @@
+{
+  "companysmith": {
+    "displayName": "CompanySmith",
+    "category": "SaaS Platform",
+    "accentColor": "#34D399",
+    "tagline": "Autonomous startup creation studio & guided formation platform",
+    "summary": "Multi-tenant SaaS startup creation studio guiding founders through a 6-stage setup wizard covering entity selection across all 50 US states plus DC, S-Corp tracks, compliance workflows, and isolated venture previews.",
+    "highlights": ["Go", "React", "PostgreSQL", "Cloud Native"],
+    "historyNote": "Rapidly architected in December 2026 from initial multi-tenant Go + React foundation to a full 51-state catalog and redesigned public showcase.",
+    "featuredOrder": 1,
+    "architectureDiagram": {
+      "title": "System Architecture — Go + React + PostgreSQL",
+      "caption": "An edge reverse proxy routes founder, operations, and isolated preview views to a React SPA and stateless Go services backed by tenant-isolated PostgreSQL Row-Level Security and a multi-tier LLM stack."
+    },
+    "screenshots": [
+      { "src": "assets/screenshots/companysmith/01-homepage-hero.webp", "caption": "Public homepage hero with live formation binder preview" },
+      { "src": "assets/screenshots/companysmith/02-guided-comparison.webp", "caption": "Side-by-side comparison highlighting the 6-step formation workflow" },
+      { "src": "assets/screenshots/companysmith/03-setup-wizard.webp", "caption": "Guided 6-stage setup wizard covering all 50 US states + DC" }
+    ]
+  },
+  "treefarm": {
+    "displayName": "TreeFarm",
+    "category": "GIS & Forestry SaaS",
+    "accentColor": "#22C55E",
+    "tagline": "Modular timberland underwriting, GIS mapping & regulatory platform",
+    "summary": "Multi-tenant SaaS for private timberland investors and tree-farm owners (20–5,000 acres) combining federal GIS data, crown mapping, parcel underwriting, guest sharing, and subscription billing.",
+    "highlights": ["TypeScript", "Go", "PostGIS", "React"],
+    "historyNote": "Built across 200+ commits in December 2026, evolving from a Go + React foundation into a full PostGIS underwriting suite with automated forester marketing tools.",
+    "featuredOrder": 2,
+    "architectureDiagram": {
+      "title": "3-Plane Forestry GIS & Underwriting SaaS Architecture",
+      "caption": "Three React planes (Investor Studio, Organization Management, Platform Operations) communicate through an edge WAF to stateless Go services and async workers backed by managed PostGIS, satellite imagery APIs, and public federal GIS."
+    },
+    "screenshots": [
+      { "src": "assets/screenshots/treefarm/01-canopy-crowns.webp", "caption": "3,673 LiDAR-derived tree crowns mapped across 37 timber stands" },
+      { "src": "assets/screenshots/treefarm/02-wetlands-operability.webp", "caption": "NWI wetlands & SMZ net-operability deductions clipped over aerial imagery" },
+      { "src": "assets/screenshots/treefarm/03-owner-package.webp", "caption": "Editorial Light owner presentation package with live timber valuation" }
+    ]
+  },
+  "tercel-labs": {
+    "displayName": "Tercel Labs",
+    "category": "Brand & Design System",
+    "accentColor": "#F97316",
+    "tagline": "Brand identity, icon exploration gallery & Swoop Design Bible",
+    "summary": "Visual identity hub for Tercel Labs featuring an interactive icon exploration gallery, design-token showcase, and the comprehensive Swoop Brand Design Bible built with vanilla web technologies.",
+    "highlights": ["Design Bible", "JavaScript", "Icon Gallery", "Brand System"],
+    "historyNote": "Launched in December 2026 as the foundational studio brand specification and visual exploration showcase.",
+    "featuredOrder": 3,
+    "architectureDiagram": {
+      "title": "Brand Identity System & Static Asset Pipeline",
+      "caption": "Structured JS token and icon datasets power both the zero-build Icon Exploration Gallery and Swoop Brand Design Bible while build scripts emit favicons, social cards, and SVG marks."
+    },
+    "screenshots": [
+      { "src": "assets/screenshots/tercel-labs/01-icon-gallery.webp", "caption": "30 bespoke vector icon marks with surface & scale toggles" },
+      { "src": "assets/screenshots/tercel-labs/02-brand-bible.webp", "caption": "Swoop Brand Design Bible covering essence and naming architecture" },
+      { "src": "assets/screenshots/tercel-labs/03-logo-suite.webp", "caption": "Mark construction grid, clear-space rules, and 18 production SVG lockups" }
+    ]
+  },
+  "LastWarCommanderHQ": {
+    "displayName": "Last War Commander HQ",
+    "category": "Game Tooling & Analytics",
+    "accentColor": "#EAB308",
+    "tagline": "Real-time tactical squad optimizer & military power calculator",
+    "summary": "Real-time tactical intelligence suite, squad optimizer, and military power calculator for Last War: Survival with a 50-hero roster, authentic star and equipment progression math, survivor grids, and cloud synchronization.",
+    "highlights": ["TypeScript", "React", "Tailwind CSS", "Cloud Backend"],
+    "historyNote": "One of the most actively iterated projects with 320+ commits from August to December 2026, growing from an optimizer prototype into a full production suite with automated asset pipelines.",
+    "featuredOrder": 4,
+    "architectureDiagram": {
+      "title": "Serverless Tactical Engine & Cloud Sync Architecture",
+      "caption": "A static edge React SPA connects to serverless cloud functions hosting combat, optimizer, and alliance analytics engines synced with managed NoSQL storage, vision OCR, chat bots, and billing."
+    },
+    "screenshots": [
+      { "src": "assets/screenshots/LastWarCommanderHQ/01-landing-hero.webp", "caption": "Live production landing page on Firebase Hosting" },
+      { "src": "assets/screenshots/LastWarCommanderHQ/02-command-pillars.webp", "caption": "Three command pillars spanning R1–R3, R4/R5, and Server President" },
+      { "src": "assets/screenshots/LastWarCommanderHQ/03-tiers-pricing.webp", "caption": "Multi-tier command plans with AI vision scan quotas" }
+    ]
+  },
+  "RayClayPrint": {
+    "displayName": "RayClayPrint",
+    "category": "3D Graphics & WebGPU",
+    "accentColor": "#A855F7",
+    "tagline": "WebGPU SDF 3D modeling studio with a Rust geometry backend",
+    "summary": "Browser-native WebGPU SDF 3D modeling studio backed by a Rust geometry and WASM engine for watertight Marching Tetrahedra STL exports and collaborative 3D workflows.",
+    "highlights": ["Rust Backend", "WebGPU SDF", "WASM", "TypeScript"],
+    "historyNote": "Engineered in December 2026 from an initial WebGPU SDF engine and Rust geometry backend into a full browser-based 3D sculpting and watertight print-export studio.",
+    "featuredOrder": 5,
+    "architectureDiagram": {
+      "title": "Hybrid WebGPU Compute Studio + Rust Backend",
+      "caption": "A two-stage WebGPU SDF raymarcher pairs with a Rust geometry workspace (API service, analytic SDF engine, Marching Tetrahedra STL exporter, and in-browser WASM bindings) behind TLS."
+    },
+    "screenshots": [
+      { "src": "assets/screenshots/RayClayPrint/01-studio-hero.webp", "caption": "RayClayPrint Studio showcase for browser-native 3D sculpting" },
+      { "src": "assets/screenshots/RayClayPrint/02-organic-sculpting.webp", "caption": "Organic clay blending, live cages, and optical gemstone cuts" },
+      { "src": "assets/screenshots/RayClayPrint/03-stl-printing.webp", "caption": "Automated watertight binary .STL mesh verification pipeline" }
+    ]
+  },
+  "zook-astro": {
+    "displayName": "Zook Astro",
+    "category": "3D Simulation & WebGL",
+    "accentColor": "#6366F1",
+    "tagline": "Galactic sector & star system evolution simulator in 3D",
+    "summary": "Interactive TypeScript, React Three Fiber, and Three.js astrophysics simulator featuring a 180k-star Milky Way backdrop, volumetric nebulae, procedural planetary textures, solar raytracing, and generative cosmic audio.",
+    "highlights": ["React Three Fiber", "Three.js", "TypeScript", "Web Audio"],
+    "historyNote": "Refactored in October 2026 from a single monolithic HTML experiment into a modular React Three Fiber 3D architecture, with ongoing environment automation in December 2026.",
+    "featuredOrder": 6,
+    "architectureDiagram": {
+      "title": "3D Astrophysics Simulation & R3F Rendering Pipeline",
+      "caption": "Seeded procedural generation feeds Morgan-Keenan classification and ZAMS evolutionary tracks into dual React Three Fiber 3D viewports paired with a generative Web Audio soundscape."
+    },
+    "screenshots": [
+      { "src": "assets/screenshots/zook-astro/01-mission-control.webp", "caption": "Mission Control launcher for the 3D Sector Sim & Astro-Architect" },
+      { "src": "assets/screenshots/zook-astro/02-3d-sector-sim.webp", "caption": "Live 3D galactic sector with HR diagram, evolution scrub, and Planet B inspector" },
+      { "src": "assets/screenshots/zook-astro/03-astro-architect.webp", "caption": "3D System Orrery and Stellaris initializer editor for the Sol system" }
+    ]
+  },
+  "polling-app": {
+    "displayName": "Polling App",
+    "category": "Web App & Data Viz",
+    "accentColor": "#3B82F6",
+    "tagline": "Interactive US election polling dashboard & state map",
+    "summary": "TypeScript and React dashboard exploring US state-level polling datasets with custom state geometry utilities, interactive map visualization, and lightweight testing environment documentation.",
+    "highlights": ["TypeScript", "React", "US State Map", "Data Viz"],
+    "historyNote": "Published in November 2024 as a focused prototype around US state polling visualization and dashboard components.",
+    "featuredOrder": 7,
+    "architectureDiagram": {
+      "title": "Client-Side US Election Polling Component Flow",
+      "caption": "Three modular TypeScript files separate population-weighted polling simulation (state-data-utils.ts), React dashboard orchestration, and SVG US map rendering."
+    }
+  },
+  "servicenow-mid-ecs-deployment": {
+    "displayName": "ServiceNow MID on AWS ECS",
+    "category": "Cloud & DevOps",
+    "accentColor": "#FB923C",
+    "tagline": "Automated ServiceNow MID Server deployment to AWS ECS",
+    "summary": "Python, Terraform, and Docker automation toolkit for provisioning and operating ServiceNow MID Servers on AWS ECS with SSM Parameter Store secrets, multi-environment config, and GitHub Actions CI/CD.",
+    "highlights": ["Python", "Terraform", "AWS ECS", "GitHub Actions"],
+    "historyNote": "Iterated in October 2024 across 14 commits adding baseline IaC, multi-environment CI/CD workflows, updated Python dependencies, and AWS SSO setup guides.",
+    "featuredOrder": 8,
+    "architectureDiagram": {
+      "title": "AWS ECS + Terraform + Python Deployment Pipeline",
+      "caption": "GitHub Actions and Python boto3 scripts orchestrate Terraform IaC, IAM roles, and encrypted SSM secrets to run containerized ServiceNow MID Servers on Amazon ECS."
+    }
+  },
+  "ansible-nmcli": {
+    "displayName": "ansible-nmcli",
+    "category": "Infrastructure & Automation",
+    "accentColor": "#EF4444",
+    "tagline": "Ansible module for configuring Linux networking via nmcli",
+    "summary": "Early open-source Ansible module written in Python enabling declarative NetworkManager connection management through the nmcli interface, earning 6 stars and 4 forks from the community.",
+    "highlights": ["Python", "Ansible", "NetworkManager", "GPLv3"],
+    "historyNote": "Authored in May 2015 during Red Hat/Ansible module development, establishing the earliest original open-source automation project in the account.",
+    "featuredOrder": 9,
+    "architectureDiagram": {
+      "title": "Ansible Control Node → Linux NetworkManager Architecture",
+      "caption": "Playbooks ship library/nmcli.py over SSH to managed Linux hosts, where AnsibleModule drives /usr/bin/nmcli over D-Bus to configure kernel network interfaces idempotently."
+    }
+  },
+  "alcamie101.github.io": {
+    "displayName": "alcamie101.github.io",
+    "category": "Portfolio & Automation",
+    "accentColor": "#38BDF8",
+    "tagline": "Self-updating GitHub project atlas & living history site",
+    "summary": "Zero-dependency static portfolio deployed on GitHub Pages that automatically tracks new repositories, authored commits, language breakdowns, and project timelines via scheduled GitHub Actions.",
+    "highlights": ["GitHub Pages", "GitHub Actions", "Vanilla JS", "SVG Generator"],
+    "historyNote": "Originally created on New Year's Day 2015 as a placeholder Jekyll site and rebuilt in December 2026 into an automated living project atlas.",
+    "featuredOrder": 10,
+    "architectureDiagram": {
+      "title": "Self-Updating GitHub Pages Atlas Architecture",
+      "caption": "Push, hourly cron, manual, and dispatch triggers invoke a zero-dependency Node 22 sync script that filters forks, sanitizes private cards, generates fallback SVGs, and deploys via GitHub Pages."
+    },
+    "screenshots": [
+      { "src": "assets/screenshots/alcamie101.github.io/01-atlas-hero.webp", "caption": "Live Project Atlas hero, KPI strip, and 2015–2026 Evolution Timeline" },
+      { "src": "assets/screenshots/alcamie101.github.io/02-project-grid.webp", "caption": "Custom 16:9 project cards with multi-language filter bar" },
+      { "src": "assets/screenshots/alcamie101.github.io/03-light-theme.webp", "caption": "Built-in light theme toggle with persisted user preference" }
+    ]
+  },
+  "ansible-modules-extras": {
+    "displayName": "ansible-modules-extras (nmcli)",
+    "category": "Infrastructure & Automation",
+    "accentColor": "#F43F5E",
+    "tagline": "Upstream NetworkManager (nmcli) module contribution to Ansible",
+    "summary": "Upstream fork of Ansible's official extra modules repository containing Chris Long's May 2015 NetworkManager (nmcli) module contribution on the NetworkManager branch.",
+    "highlights": ["Python", "Ansible", "NetworkManager", "Upstream PR"],
+    "historyNote": "Includes 3 commits on the NetworkManager branch (May 12–14, 2015) implementing the nmcli module and addressing Ansible maintainer review comments.",
+    "architectureDiagram": {
+      "title": "Upstream Ansible Module Contribution & Review Flow",
+      "caption": "Traces how the standalone ansible-nmcli prototype was adapted into Ansible Extras module spec on the NetworkManager branch, reviewed by maintainers, validated in CI, and targeted at official Ansible."
+    }
+  }
+}

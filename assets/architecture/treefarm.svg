@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="TreeFarm — 3-Plane GIS &amp; Underwriting SaaS architecture diagram">
+  <defs>
+    <radialGradient id="g1-tf" cx="16%" cy="14%" r="58%">
+      <stop offset="0%" stop-color="#22C55E" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0B101B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2-tf" cx="86%" cy="88%" r="54%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0B101B" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-tf" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94A3B8" stroke-opacity="0.065" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1" fill="#94A3B8" fill-opacity="0.18"/>
+    </pattern>
+    <marker id="arr-tf" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#22C55E"/>
+    </marker>
+    <marker id="arr2-tf" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#F59E0B"/>
+    </marker>
+    <marker id="arrm-tf" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#94A3B8"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="675" fill="#0B101B"/>
+  <rect width="1200" height="675" fill="url(#grid-tf)"/>
+  <rect width="1200" height="675" fill="url(#g1-tf)"/>
+  <rect width="1200" height="675" fill="url(#g2-tf)"/>
+
+  <!-- Outer frame -->
+  <rect x="20" y="20" width="1160" height="635" rx="16" fill="none" stroke="#94A3B8" stroke-opacity="0.18" stroke-width="1.25"/>
+
+  <!-- Header -->
+  <rect x="44" y="42" width="5" height="44" rx="2.5" fill="#22C55E"/>
+  <text x="62" y="61" fill="#F8FAFC" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="21" font-weight="700" letter-spacing="-0.3">TreeFarm — 3-Plane GIS &amp; Underwriting SaaS</text>
+  <text x="62" y="81" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="12.5" font-weight="500">Multi-tenant timberland platform · Go Serverless + PostGIS RLS + Earth Engine</text>
+
+  <g transform="translate(1156, 50)">
+    <rect x="-218.29999999999998" y="0" width="218.29999999999998" height="28" rx="14" fill="#0F172A" fill-opacity="0.9" stroke="#22C55E" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="-109.14999999999999" y="18" text-anchor="middle" fill="#22C55E" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600" letter-spacing="0.6">GO · POSTGIS · MAPLIBRE</text>
+  </g>
+
+  <line x1="44" y1="100" x2="1156" y2="100" stroke="#94A3B8" stroke-opacity="0.14" stroke-width="1"/>
+
+  
+  <g>
+    <rect x="44" y="124" width="300" height="312" rx="12" fill="#0F172A" fill-opacity="0.72" stroke="#22C55E" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="58" y1="124" x2="140" y2="124" stroke="#22C55E" stroke-opacity="0.85" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="58" y="146" fill="#22C55E" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="600" letter-spacing="0.8">CLIENT SPA (CDN · REACT + TS)</text>
+  </g>
+  <g>
+    <rect x="62" y="166" width="264" height="72" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#22C55E" stroke-opacity="0.68" stroke-width="1.6"/>
+    <rect x="62" y="175" width="3" height="54" rx="1.5" fill="#22C55E" fill-opacity="0.88"/>
+    <text x="194" y="189" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Plane 1: Owner &amp; Investor Studio</text>
+    <text x="194" y="205" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">MapLibre GL · Deck.gl · Terra Draw</text>
+  </g>
+  <g>
+    <rect x="62" y="252" width="264" height="72" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#F59E0B" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="62" y="261" width="3" height="54" rx="1.5" fill="#F59E0B" fill-opacity="0.88"/>
+    <text x="194" y="275" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Plane 2: Organization Management</text>
+    <text x="194" y="291" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Team RBAC · Modules · Billing</text>
+  </g>
+  <g>
+    <rect x="62" y="338" width="264" height="72" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#38BDF8" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="62" y="347" width="3" height="54" rx="1.5" fill="#38BDF8" fill-opacity="0.88"/>
+    <text x="194" y="361" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Plane 3: Platform Operations</text>
+    <text x="194" y="377" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Observability · Governance · Audit</text>
+  </g>
+  <g>
+    <rect x="44" y="456" width="300" height="144" rx="12" fill="#0F172A" fill-opacity="0.72" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="58" y1="456" x2="140" y2="456" stroke="#38BDF8" stroke-opacity="0.85" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="58" y="478" fill="#38BDF8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="600" letter-spacing="0.8">EDGE &amp; IDENTITY</text>
+  </g>
+  <g>
+    <rect x="62" y="498" width="264" height="80" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#38BDF8" stroke-opacity="0.68" stroke-width="1.6"/>
+    <rect x="62" y="507" width="3" height="62" rx="1.5" fill="#38BDF8" fill-opacity="0.88"/>
+    <text x="194" y="521" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Edge WAF + HTTPS Load Balancer</text>
+    <text x="194" y="537" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Federated Auth · SSO · Scoped Guest Links</text>
+  </g>
+  <g>
+    <rect x="376" y="124" width="344" height="476" rx="12" fill="#0F172A" fill-opacity="0.72" stroke="#22C55E" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="390" y1="124" x2="472" y2="124" stroke="#22C55E" stroke-opacity="0.85" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="390" y="146" fill="#22C55E" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="600" letter-spacing="0.8">GO SERVERLESS COMPUTE</text>
+  </g>
+  <g>
+    <rect x="394" y="168" width="308" height="92" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#22C55E" stroke-opacity="0.68" stroke-width="1.6"/>
+    <rect x="394" y="177" width="3" height="74" rx="1.5" fill="#22C55E" fill-opacity="0.88"/>
+    <text x="548" y="191" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Go API Service</text>
+    <text x="548" y="207" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Minimal container runtime</text><text x="548" y="221" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Auth · Tenant Isolation · Module Gating</text>
+  </g>
+  <g>
+    <rect x="394" y="290" width="308" height="72" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#F59E0B" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="394" y="299" width="3" height="54" rx="1.5" fill="#F59E0B" fill-opacity="0.88"/>
+    <text x="548" y="313" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Event Bus &amp; Task Queue</text>
+    <text x="548" y="329" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Async job dispatch &amp; webhook fan-out</text>
+  </g>
+  <g>
+    <rect x="394" y="392" width="308" height="102" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#22C55E" stroke-opacity="0.68" stroke-width="1.6"/>
+    <rect x="394" y="401" width="3" height="84" rx="1.5" fill="#22C55E" fill-opacity="0.88"/>
+    <text x="548" y="415" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Async Worker Jobs</text>
+    <text x="548" y="431" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">EO Scans · Crown Detection</text><text x="548" y="445" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Stumpage Refresh · PDF Packs</text>
+  </g>
+  <g>
+    <rect x="394" y="514" width="308" height="64" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#A855F7" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="394" y="523" width="3" height="46" rx="1.5" fill="#A855F7" fill-opacity="0.88"/>
+    <text x="548" y="537" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Modular Plugin Interface</text>
+    <text x="548" y="553" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Swappable GIS, Billing &amp; Email plugins</text>
+  </g>
+  <g>
+    <rect x="752" y="124" width="404" height="476" rx="12" fill="#0F172A" fill-opacity="0.72" stroke="#F59E0B" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="766" y1="124" x2="848" y2="124" stroke="#F59E0B" stroke-opacity="0.85" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="766" y="146" fill="#F59E0B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="600" letter-spacing="0.8">PERSISTENCE, GIS &amp; EXTERNAL APIS</text>
+  </g>
+  <g>
+    <rect x="770" y="168" width="180" height="92" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#22C55E" stroke-opacity="0.68" stroke-width="1.6"/>
+    <rect x="770" y="177" width="3" height="74" rx="1.5" fill="#22C55E" fill-opacity="0.88"/>
+    <text x="860" y="191" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Managed PostGIS</text>
+    <text x="860" y="207" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Spatial DB</text><text x="860" y="221" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Tenant-scoped RLS</text>
+  </g>
+  <g>
+    <rect x="962" y="168" width="176" height="92" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#38BDF8" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="962" y="177" width="3" height="74" rx="1.5" fill="#38BDF8" fill-opacity="0.88"/>
+    <text x="1050" y="191" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Object Storage</text>
+    <text x="1050" y="207" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">EO chips · PDFs</text><text x="1050" y="221" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">media artifacts</text>
+  </g>
+  <g>
+    <rect x="770" y="284" width="368" height="74" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#F59E0B" stroke-opacity="0.68" stroke-width="1.6"/>
+    <rect x="770" y="293" width="3" height="56" rx="1.5" fill="#F59E0B" fill-opacity="0.88"/>
+    <text x="954" y="307" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Earth Engine API</text>
+    <text x="954" y="323" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Satellite Imagery · LiDAR Elevation Models</text>
+  </g>
+  <g>
+    <rect x="770" y="376" width="180" height="74" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#A855F7" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="770" y="385" width="3" height="56" rx="1.5" fill="#A855F7" fill-opacity="0.88"/>
+    <text x="860" y="399" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Multimodal AI</text>
+    <text x="860" y="415" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Vision · Grounding</text>
+  </g>
+  <g>
+    <rect x="962" y="376" width="176" height="74" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#38BDF8" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="962" y="385" width="3" height="56" rx="1.5" fill="#38BDF8" fill-opacity="0.88"/>
+    <text x="1050" y="399" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Maps &amp; Routing API</text>
+    <text x="1050" y="415" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Places · Routes · Elev</text>
+  </g>
+  <g>
+    <rect x="770" y="468" width="180" height="102" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#22C55E" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="770" y="477" width="3" height="84" rx="1.5" fill="#22C55E" fill-opacity="0.88"/>
+    <text x="860" y="491" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Public Federal GIS</text>
+    <text x="860" y="507" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">USDA SSURGO Soils</text><text x="860" y="521" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">USFWS NWI · FEMA</text>
+  </g>
+  <g>
+    <rect x="962" y="468" width="176" height="102" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#F59E0B" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="962" y="477" width="3" height="84" rx="1.5" fill="#F59E0B" fill-opacity="0.88"/>
+    <text x="1050" y="491" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Subscription Billing</text>
+    <text x="1050" y="507" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Plans · Credit Packs</text><text x="1050" y="521" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Signed Webhooks</text>
+  </g><path d="M 194 410 L 194 498" fill="none" stroke="#64748B" stroke-opacity="0.68" stroke-width="1.6" marker-end="url(#arrm-tf)"/>
+  <g>
+    <rect x="174" y="435" width="40" height="18" rx="9" fill="#0B101B" fill-opacity="0.95" stroke="#94A3B8" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="194" y="447.5" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600">Auth</text>
+  </g><path d="M 326 538 L 394 220" fill="none" stroke="#22C55E" stroke-opacity="0.85" stroke-width="1.6" marker-end="url(#arr-tf)"/>
+  <g>
+    <rect x="337.5" y="335" width="45" height="18" rx="9" fill="#0B101B" fill-opacity="0.95" stroke="#22C55E" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="360" y="347.5" text-anchor="middle" fill="#22C55E" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600">HTTPS</text>
+  </g><path d="M 548 260 L 548 290" fill="none" stroke="#F59E0B" stroke-opacity="0.85" stroke-width="1.6" marker-end="url(#arr2-tf)"/><path d="M 548 362 L 548 392" fill="none" stroke="#22C55E" stroke-opacity="0.85" stroke-width="1.6" marker-end="url(#arr-tf)"/>
+  <g>
+    <rect x="525.5" y="368" width="45" height="18" rx="9" fill="#0B101B" fill-opacity="0.95" stroke="#22C55E" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="548" y="380.5" text-anchor="middle" fill="#22C55E" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600">Tasks</text>
+  </g><path d="M 702 204 L 770 204" fill="none" stroke="#22C55E" stroke-opacity="0.85" stroke-width="1.6" marker-end="url(#arr-tf)"/>
+  <g>
+    <rect x="716" y="179" width="40" height="18" rx="9" fill="#0B101B" fill-opacity="0.95" stroke="#22C55E" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="736" y="191.5" text-anchor="middle" fill="#22C55E" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600">RLS</text>
+  </g><path d="M 702 426 L 770 228" fill="none" stroke="#22C55E" stroke-opacity="0.85" stroke-width="1.6" marker-end="url(#arr-tf)"/><path d="M 702 440 L 770 322" fill="none" stroke="#F59E0B" stroke-opacity="0.85" stroke-width="1.6" marker-end="url(#arr2-tf)"/>
+  <g>
+    <rect x="716" y="359" width="40" height="18" rx="9" fill="#0B101B" fill-opacity="0.95" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="736" y="371.5" text-anchor="middle" fill="#F59E0B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600">REST</text>
+  </g><path d="M 702 456 L 770 412" fill="none" stroke="#64748B" stroke-opacity="0.68" stroke-width="1.6" marker-end="url(#arrm-tf)"/><path d="M 702 472 L 770 518" fill="none" stroke="#64748B" stroke-opacity="0.68" stroke-width="1.6" marker-end="url(#arrm-tf)"/><path d="M 1050 570 L 1050 588 L 736 588 L 736 238 L 702 238" fill="none" stroke="#F59E0B" stroke-opacity="0.85" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arr2-tf)"/>
+  <g>
+    <rect x="860" y="579" width="40" height="18" rx="9" fill="#0B101B" fill-opacity="0.95" stroke="#F59E0B" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="880" y="591.5" text-anchor="middle" fill="#F59E0B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600">Hook</text>
+  </g>
+
+  <!-- Footer watermark bar -->
+  <text x="44" y="636" fill="#64748B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" letter-spacing="0.4">ALCAMIE101.GITHUB.IO · SYSTEM ARCHITECTURE BLUEPRINT</text>
+  <text x="1156" y="636" text-anchor="end" fill="#64748B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" letter-spacing="0.4">16:9 VECTOR DIAGRAM</text>
+</svg>

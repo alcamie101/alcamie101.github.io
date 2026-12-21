@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="alcamie101.github.io — Automation Architecture architecture diagram">
+  <defs>
+    <radialGradient id="g1-aio" cx="16%" cy="14%" r="58%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0B101B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2-aio" cx="86%" cy="88%" r="54%">
+      <stop offset="0%" stop-color="#818CF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0B101B" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-aio" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94A3B8" stroke-opacity="0.065" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1" fill="#94A3B8" fill-opacity="0.18"/>
+    </pattern>
+    <marker id="arr-aio" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arr2-aio" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#818CF8"/>
+    </marker>
+    <marker id="arrm-aio" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#94A3B8"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="675" fill="#0B101B"/>
+  <rect width="1200" height="675" fill="url(#grid-aio)"/>
+  <rect width="1200" height="675" fill="url(#g1-aio)"/>
+  <rect width="1200" height="675" fill="url(#g2-aio)"/>
+
+  <!-- Outer frame -->
+  <rect x="20" y="20" width="1160" height="635" rx="16" fill="none" stroke="#94A3B8" stroke-opacity="0.18" stroke-width="1.25"/>
+
+  <!-- Header -->
+  <rect x="44" y="42" width="5" height="44" rx="2.5" fill="#38BDF8"/>
+  <text x="62" y="61" fill="#F8FAFC" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="21" font-weight="700" letter-spacing="-0.3">alcamie101.github.io — Automation Architecture</text>
+  <text x="62" y="81" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="12.5" font-weight="500">Self-updating zero-dependency GitHub Pages atlas with scheduled sync &amp; SVG generation</text>
+
+  <g transform="translate(1156, 50)">
+    <rect x="-234.5" y="0" width="234.5" height="28" rx="14" fill="#0F172A" fill-opacity="0.9" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="-117.25" y="18" text-anchor="middle" fill="#38BDF8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600" letter-spacing="0.6">ACTIONS · NODE 22 · PAGES</text>
+  </g>
+
+  <line x1="44" y1="100" x2="1156" y2="100" stroke="#94A3B8" stroke-opacity="0.14" stroke-width="1"/>
+
+  
+  <g>
+    <rect x="44" y="134" width="240" height="456" rx="12" fill="#0F172A" fill-opacity="0.72" stroke="#818CF8" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="58" y1="134" x2="140" y2="134" stroke="#818CF8" stroke-opacity="0.85" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="58" y="156" fill="#818CF8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="600" letter-spacing="0.8">WORKFLOW TRIGGERS</text>
+  </g>
+  <g>
+    <rect x="64" y="184" width="200" height="68" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#38BDF8" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="64" y="193" width="3" height="50" rx="1.5" fill="#38BDF8" fill-opacity="0.88"/>
+    <text x="164" y="207" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">push (master)</text>
+    <text x="164" y="223" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Site code or asset edits</text>
+  </g>
+  <g>
+    <rect x="64" y="274" width="200" height="68" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#818CF8" stroke-opacity="0.68" stroke-width="1.6"/>
+    <rect x="64" y="283" width="3" height="50" rx="1.5" fill="#818CF8" fill-opacity="0.88"/>
+    <text x="164" y="297" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Hourly Schedule</text>
+    <text x="164" y="313" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">cron: 0 * * * *</text>
+  </g>
+  <g>
+    <rect x="64" y="364" width="200" height="68" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#34D399" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="64" y="373" width="3" height="50" rx="1.5" fill="#34D399" fill-opacity="0.88"/>
+    <text x="164" y="387" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">workflow_dispatch</text>
+    <text x="164" y="403" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Manual Actions run</text>
+  </g>
+  <g>
+    <rect x="64" y="454" width="200" height="78" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#A855F7" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="64" y="463" width="3" height="60" rx="1.5" fill="#A855F7" fill-opacity="0.88"/>
+    <text x="164" y="477" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">repository_dispatch</text>
+    <text x="164" y="493" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">event: repo-updated</text><text x="164" y="507" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">instant cross-repo sync</text>
+  </g>
+  <g>
+    <rect x="318" y="134" width="476" height="456" rx="12" fill="#0F172A" fill-opacity="0.72" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="332" y1="134" x2="414" y2="134" stroke="#38BDF8" stroke-opacity="0.85" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="332" y="156" fill="#38BDF8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="600" letter-spacing="0.8">GITHUB ACTIONS · NODE 22 SYNC ENGINE</text>
+  </g>
+  <g>
+    <rect x="338" y="178" width="436" height="74" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#38BDF8" stroke-opacity="0.68" stroke-width="1.6"/>
+    <rect x="338" y="187" width="3" height="56" rx="1.5" fill="#38BDF8" fill-opacity="0.88"/>
+    <text x="556" y="201" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">GitHub REST API (scripts/sync-repos.mjs)</text>
+    <text x="556" y="217" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Reads public + optional PORTFOLIO_TOKEN private repos</text>
+  </g>
+  <g>
+    <rect x="338" y="274" width="208" height="86" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#818CF8" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="338" y="283" width="3" height="68" rx="1.5" fill="#818CF8" fill-opacity="0.88"/>
+    <text x="442" y="297" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Fork &amp; Commit Filter</text>
+    <text x="442" y="313" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Skips uncontributed forks</text><text x="442" y="327" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Ignores bot sync commits</text>
+  </g>
+  <g>
+    <rect x="566" y="274" width="208" height="86" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#F59E0B" stroke-opacity="0.68" stroke-width="1.6"/>
+    <rect x="566" y="283" width="3" height="68" rx="1.5" fill="#F59E0B" fill-opacity="0.88"/>
+    <text x="670" y="297" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Privacy Sanitizer</text>
+    <text x="670" y="313" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Strips URLs, SHAs, emails</text><text x="670" y="327" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Preserves private cards</text>
+  </g>
+  <g>
+    <rect x="338" y="382" width="208" height="86" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#A855F7" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="338" y="391" width="3" height="68" rx="1.5" fill="#A855F7" fill-opacity="0.88"/>
+    <text x="442" y="405" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">SVG Fallback Engine</text>
+    <text x="442" y="421" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">generate-thumbnail.mjs</text><text x="442" y="435" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">16:9 art for new repos</text>
+  </g>
+  <g>
+    <rect x="566" y="382" width="208" height="86" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#34D399" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="566" y="391" width="3" height="68" rx="1.5" fill="#34D399" fill-opacity="0.88"/>
+    <text x="670" y="405" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Idempotency Gate</text>
+    <text x="670" y="421" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Diffs data/repos.json</text><text x="670" y="435" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Skips no-op commits</text>
+  </g>
+  <g>
+    <rect x="338" y="490" width="436" height="72" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#38BDF8" stroke-opacity="0.68" stroke-width="1.6"/>
+    <rect x="338" y="499" width="3" height="54" rx="1.5" fill="#38BDF8" fill-opacity="0.88"/>
+    <text x="556" y="513" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">actions/upload-pages-artifact → deploy-pages@v4</text>
+    <text x="556" y="529" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Stages index, app, assets/ &amp; data/ into _dist</text>
+  </g>
+  <g>
+    <rect x="828" y="134" width="328" height="456" rx="12" fill="#0F172A" fill-opacity="0.72" stroke="#34D399" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="842" y1="134" x2="924" y2="134" stroke="#34D399" stroke-opacity="0.85" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="842" y="156" fill="#34D399" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="600" letter-spacing="0.8">GITHUB PAGES STATIC SITE</text>
+  </g>
+  <g>
+    <rect x="848" y="184" width="288" height="92" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#34D399" stroke-opacity="0.68" stroke-width="1.6"/>
+    <rect x="848" y="193" width="3" height="74" rx="1.5" fill="#34D399" fill-opacity="0.88"/>
+    <text x="992" y="207" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">alcamie101.github.io CDN</text>
+    <text x="992" y="223" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Zero-dependency HTML/CSS/JS</text><text x="992" y="237" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Dark/Light theme &amp; live filters</text>
+  </g>
+  <g>
+    <rect x="848" y="300" width="288" height="82" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#38BDF8" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="848" y="309" width="3" height="64" rx="1.5" fill="#38BDF8" fill-opacity="0.88"/>
+    <text x="992" y="323" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">data/repos.json</text>
+    <text x="992" y="339" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Auto-updated catalog, stats</text><text x="992" y="353" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">&amp; 12-period sparklines</text>
+  </g>
+  <g>
+    <rect x="848" y="404" width="288" height="152" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#818CF8" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="848" y="413" width="3" height="134" rx="1.5" fill="#818CF8" fill-opacity="0.88"/>
+    <text x="992" y="427" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">assets/ Media Bundles</text>
+    <text x="992" y="443" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">thumbnails/*.webp (16:9 art)</text><text x="992" y="457" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">screenshots/&lt;repo&gt;/*.webp</text><text x="992" y="471" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">architecture/&lt;repo&gt;.svg</text><text x="992" y="485" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Full-screen lightbox viewer</text>
+  </g><path d="M 264 218 L 338 214" fill="none" stroke="#38BDF8" stroke-opacity="0.85" stroke-width="1.6" marker-end="url(#arr-aio)"/><path d="M 264 308 L 338 228" fill="none" stroke="#818CF8" stroke-opacity="0.85" stroke-width="1.6" marker-end="url(#arr2-aio)"/><path d="M 264 398 L 338 238" fill="none" stroke="#64748B" stroke-opacity="0.68" stroke-width="1.6" marker-end="url(#arrm-aio)"/><path d="M 264 494 L 338 248" fill="none" stroke="#64748B" stroke-opacity="0.68" stroke-width="1.6" marker-end="url(#arrm-aio)"/><path d="M 442 252 L 442 274" fill="none" stroke="#38BDF8" stroke-opacity="0.85" stroke-width="1.6" marker-end="url(#arr-aio)"/><path d="M 670 252 L 670 274" fill="none" stroke="#38BDF8" stroke-opacity="0.85" stroke-width="1.6" marker-end="url(#arr-aio)"/><path d="M 442 360 L 442 382" fill="none" stroke="#64748B" stroke-opacity="0.68" stroke-width="1.6" marker-end="url(#arrm-aio)"/><path d="M 670 360 L 670 382" fill="none" stroke="#818CF8" stroke-opacity="0.85" stroke-width="1.6" marker-end="url(#arr2-aio)"/><path d="M 670 468 L 670 490" fill="none" stroke="#38BDF8" stroke-opacity="0.85" stroke-width="1.6" marker-end="url(#arr-aio)"/><path d="M 774 526 L 848 232" fill="none" stroke="#38BDF8" stroke-opacity="0.85" stroke-width="1.6" marker-end="url(#arr-aio)"/>
+  <g>
+    <rect x="785.4" y="351" width="51.2" height="18" rx="9" fill="#0B101B" fill-opacity="0.95" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="811" y="363.5" text-anchor="middle" fill="#38BDF8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600">deploy</text>
+  </g><path d="M 992 276 L 992 300" fill="none" stroke="#64748B" stroke-opacity="0.68" stroke-width="1.6" marker-end="url(#arrm-aio)"/><path d="M 992 382 L 992 404" fill="none" stroke="#64748B" stroke-opacity="0.68" stroke-width="1.6" marker-end="url(#arrm-aio)"/>
+
+  <!-- Footer watermark bar -->
+  <text x="44" y="636" fill="#64748B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" letter-spacing="0.4">ALCAMIE101.GITHUB.IO · SYSTEM ARCHITECTURE BLUEPRINT</text>
+  <text x="1156" y="636" text-anchor="end" fill="#64748B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" letter-spacing="0.4">16:9 VECTOR DIAGRAM</text>
+</svg>

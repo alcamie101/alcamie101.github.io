@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="CompanySmith — System Architecture architecture diagram">
+  <defs>
+    <radialGradient id="g1-cs" cx="16%" cy="14%" r="58%">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0B101B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="g2-cs" cx="86%" cy="88%" r="54%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0B101B" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid-cs" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#94A3B8" stroke-opacity="0.065" stroke-width="1"/>
+      <circle cx="0" cy="0" r="1" fill="#94A3B8" fill-opacity="0.18"/>
+    </pattern>
+    <marker id="arr-cs" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#34D399"/>
+    </marker>
+    <marker id="arr2-cs" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#38BDF8"/>
+    </marker>
+    <marker id="arrm-cs" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.2 L 9 5 L 0 8.8 z" fill="#94A3B8"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="675" fill="#0B101B"/>
+  <rect width="1200" height="675" fill="url(#grid-cs)"/>
+  <rect width="1200" height="675" fill="url(#g1-cs)"/>
+  <rect width="1200" height="675" fill="url(#g2-cs)"/>
+
+  <!-- Outer frame -->
+  <rect x="20" y="20" width="1160" height="635" rx="16" fill="none" stroke="#94A3B8" stroke-opacity="0.18" stroke-width="1.25"/>
+
+  <!-- Header -->
+  <rect x="44" y="42" width="5" height="44" rx="2.5" fill="#34D399"/>
+  <text x="62" y="61" fill="#F8FAFC" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="21" font-weight="700" letter-spacing="-0.3">CompanySmith — System Architecture</text>
+  <text x="62" y="81" fill="#94A3B8" font-family="Inter, system-ui, sans-serif" font-size="12.5" font-weight="500">Multi-tenant startup creation studio · Go + React + PostgreSQL Row-Level Security</text>
+
+  <g transform="translate(1156, 50)">
+    <rect x="-218.29999999999998" y="0" width="218.29999999999998" height="28" rx="14" fill="#0F172A" fill-opacity="0.9" stroke="#34D399" stroke-opacity="0.45" stroke-width="1.2"/>
+    <text x="-109.14999999999999" y="18" text-anchor="middle" fill="#34D399" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.5" font-weight="600" letter-spacing="0.6">GO · REACT · POSTGRESQL</text>
+  </g>
+
+  <line x1="44" y1="100" x2="1156" y2="100" stroke="#94A3B8" stroke-opacity="0.14" stroke-width="1"/>
+
+  
+  <g>
+    <rect x="44" y="126" width="200" height="474" rx="12" fill="#0F172A" fill-opacity="0.72" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="58" y1="126" x2="140" y2="126" stroke="#38BDF8" stroke-opacity="0.85" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="58" y="148" fill="#38BDF8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="600" letter-spacing="0.8">EDGE &amp; ROUTING</text>
+  </g>
+  <g>
+    <rect x="62" y="174" width="164" height="86" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#38BDF8" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="62" y="183" width="3" height="68" rx="1.5" fill="#38BDF8" fill-opacity="0.88"/>
+    <text x="144" y="197" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Founders &amp; Browser</text>
+    <text x="144" y="213" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Startup workspace</text><text x="144" y="227" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">6-stage guided wizard</text><text x="144" y="241" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">support experience</text>
+  </g>
+  <g>
+    <rect x="62" y="290" width="164" height="86" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#F59E0B" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="62" y="299" width="3" height="68" rx="1.5" fill="#F59E0B" fill-opacity="0.88"/>
+    <text x="144" y="313" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Operators</text>
+    <text x="144" y="329" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Operations Console</text><text x="144" y="343" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Role-gated workspace</text><text x="144" y="357" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">service diagnostics</text>
+  </g>
+  <g>
+    <rect x="62" y="412" width="164" height="108" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#38BDF8" stroke-opacity="0.68" stroke-width="1.6"/>
+    <rect x="62" y="421" width="3" height="90" rx="1.5" fill="#38BDF8" fill-opacity="0.88"/>
+    <text x="144" y="435" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Edge Reverse Proxy &amp; LB</text>
+    <text x="144" y="451" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">HTTPS routing</text><text x="144" y="465" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">isolated previews</text><text x="144" y="479" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">API gateway layer</text>
+  </g>
+  <g>
+    <rect x="276" y="126" width="240" height="474" rx="12" fill="#0F172A" fill-opacity="0.72" stroke="#38BDF8" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="290" y1="126" x2="372" y2="126" stroke="#38BDF8" stroke-opacity="0.85" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="290" y="148" fill="#38BDF8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="600" letter-spacing="0.8">FRONTEND APPLICATION</text>
+  </g>
+  <g>
+    <rect x="294" y="178" width="204" height="100" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#38BDF8" stroke-opacity="0.68" stroke-width="1.6"/>
+    <rect x="294" y="187" width="3" height="82" rx="1.5" fill="#38BDF8" fill-opacity="0.88"/>
+    <text x="396" y="201" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Web Application SPA</text>
+    <text x="396" y="217" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">React + Vite</text><text x="396" y="231" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Guided setup wizard</text><text x="396" y="245" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">50-state catalog UI</text>
+  </g>
+  <g>
+    <rect x="294" y="304" width="204" height="86" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#F59E0B" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="294" y="313" width="3" height="68" rx="1.5" fill="#F59E0B" fill-opacity="0.88"/>
+    <text x="396" y="327" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Operations Console</text>
+    <text x="396" y="343" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Role-gated admin UI</text><text x="396" y="357" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Support triage &amp; queues</text><text x="396" y="371" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Platform configuration</text>
+  </g>
+  <g>
+    <rect x="294" y="416" width="204" height="96" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#34D399" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="294" y="425" width="3" height="78" rx="1.5" fill="#34D399" fill-opacity="0.88"/>
+    <text x="396" y="439" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Venture Preview Host</text>
+    <text x="396" y="455" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Isolated preview host</text><text x="396" y="469" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Generated site rendering</text><text x="396" y="483" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Entitled document kit</text>
+  </g>
+  <g>
+    <rect x="548" y="126" width="336" height="474" rx="12" fill="#0F172A" fill-opacity="0.72" stroke="#34D399" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="562" y1="126" x2="644" y2="126" stroke="#34D399" stroke-opacity="0.85" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="562" y="148" fill="#34D399" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="600" letter-spacing="0.8">GO BACKEND SERVICES (DISTROLESS)</text>
+  </g>
+  <g>
+    <rect x="566" y="168" width="300" height="68" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#34D399" stroke-opacity="0.68" stroke-width="1.6"/>
+    <rect x="566" y="177" width="3" height="50" rx="1.5" fill="#34D399" fill-opacity="0.88"/>
+    <text x="716" y="191" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">API &amp; Auth Middleware</text>
+    <text x="716" y="207" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Session auth · MFA · RBAC</text>
+  </g>
+  <g>
+    <rect x="566" y="254" width="142" height="64" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#34D399" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="566" y="263" width="3" height="46" rx="1.5" fill="#34D399" fill-opacity="0.88"/>
+    <text x="637" y="277" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Workflow</text>
+    <text x="637" y="293" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">6-stage flow</text><text x="637" y="307" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">orchestrator</text>
+  </g>
+  <g>
+    <rect x="724" y="254" width="142" height="64" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#34D399" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="724" y="263" width="3" height="46" rx="1.5" fill="#34D399" fill-opacity="0.88"/>
+    <text x="795" y="277" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Jurisdiction</text>
+    <text x="795" y="293" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">51-state catalog</text><text x="795" y="307" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">entitlements</text>
+  </g>
+  <g>
+    <rect x="566" y="334" width="142" height="64" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#F59E0B" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="566" y="343" width="3" height="46" rx="1.5" fill="#F59E0B" fill-opacity="0.88"/>
+    <text x="637" y="357" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Compliance Gate</text>
+    <text x="637" y="373" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Zero-Vault</text><text x="637" y="387" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">human review</text>
+  </g>
+  <g>
+    <rect x="724" y="334" width="142" height="64" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#34D399" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="724" y="343" width="3" height="46" rx="1.5" fill="#34D399" fill-opacity="0.88"/>
+    <text x="795" y="357" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Provisioning</text>
+    <text x="795" y="373" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Entity setup</text><text x="795" y="387" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">workflows</text>
+  </g>
+  <g>
+    <rect x="566" y="414" width="142" height="64" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#38BDF8" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="566" y="423" width="3" height="46" rx="1.5" fill="#38BDF8" fill-opacity="0.88"/>
+    <text x="637" y="437" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Support Inbox</text>
+    <text x="637" y="453" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Ticketing</text><text x="637" y="467" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">operator flows</text>
+  </g>
+  <g>
+    <rect x="724" y="414" width="142" height="64" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#38BDF8" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="724" y="423" width="3" height="46" rx="1.5" fill="#38BDF8" fill-opacity="0.88"/>
+    <text x="795" y="437" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Telemetry</text>
+    <text x="795" y="453" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Audit logs</text><text x="795" y="467" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">health probes</text>
+  </g>
+  <g>
+    <rect x="566" y="496" width="300" height="74" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#A855F7" stroke-opacity="0.68" stroke-width="1.6"/>
+    <rect x="566" y="505" width="3" height="56" rx="1.5" fill="#A855F7" fill-opacity="0.88"/>
+    <text x="716" y="519" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">AI Model Router &amp; Secrets Layer</text>
+    <text x="716" y="535" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Multi-tier LLM orchestration · managed keys</text>
+  </g>
+  <g>
+    <rect x="916" y="126" width="240" height="474" rx="12" fill="#0F172A" fill-opacity="0.72" stroke="#A855F7" stroke-opacity="0.28" stroke-width="1.2"/>
+    <line x1="930" y1="126" x2="1012" y2="126" stroke="#A855F7" stroke-opacity="0.85" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="930" y="148" fill="#A855F7" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10" font-weight="600" letter-spacing="0.8">DATA &amp; AI STACK</text>
+  </g>
+  <g>
+    <rect x="934" y="178" width="204" height="114" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#34D399" stroke-opacity="0.68" stroke-width="1.6"/>
+    <rect x="934" y="187" width="3" height="96" rx="1.5" fill="#34D399" fill-opacity="0.88"/>
+    <text x="1036" y="201" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">PostgreSQL</text>
+    <text x="1036" y="217" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Row-Level Security</text><text x="1036" y="231" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Tenant-isolated data</text><text x="1036" y="245" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Managed migrations</text>
+  </g>
+  <g>
+    <rect x="934" y="326" width="204" height="110" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#A855F7" stroke-opacity="0.68" stroke-width="1.6"/>
+    <rect x="934" y="335" width="3" height="92" rx="1.5" fill="#A855F7" fill-opacity="0.88"/>
+    <text x="1036" y="349" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Multi-Tier LLM Stack</text>
+    <text x="1036" y="365" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Fast draft tier</text><text x="1036" y="379" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Balanced reasoning tier</text><text x="1036" y="393" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">High-fidelity tier</text>
+  </g>
+  <g>
+    <rect x="934" y="466" width="204" height="96" rx="9" fill="#111C32" fill-opacity="0.96" stroke="#38BDF8" stroke-opacity="0.36" stroke-width="1.15"/>
+    <rect x="934" y="475" width="3" height="78" rx="1.5" fill="#38BDF8" fill-opacity="0.88"/>
+    <text x="1036" y="489" text-anchor="middle" fill="#F1F5F9" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="12.5" font-weight="600">Serverless Cloud Runtime</text>
+    <text x="1036" y="505" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Stateless multi-replica</text><text x="1036" y="519" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Minimal runtime images</text><text x="1036" y="533" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="10.2">Managed secret injection</text>
+  </g><path d="M 144 260 L 144 412" fill="none" stroke="#38BDF8" stroke-opacity="0.85" stroke-width="1.6" marker-end="url(#arr2-cs)"/><path d="M 226 333 L 294 333" fill="none" stroke="#64748B" stroke-opacity="0.68" stroke-width="1.6" marker-end="url(#arrm-cs)"/><path d="M 226 446 L 294 228" fill="none" stroke="#38BDF8" stroke-opacity="0.85" stroke-width="1.6" marker-end="url(#arr2-cs)"/>
+  <g>
+    <rect x="240" y="317" width="40" height="18" rx="9" fill="#0B101B" fill-opacity="0.95" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="260" y="329.5" text-anchor="middle" fill="#38BDF8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600">SPA</text>
+  </g><path d="M 226 466 L 294 466" fill="none" stroke="#34D399" stroke-opacity="0.85" stroke-width="1.6" marker-end="url(#arr-cs)"/>
+  <g>
+    <rect x="237.5" y="479" width="45" height="18" rx="9" fill="#0B101B" fill-opacity="0.95" stroke="#34D399" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="260" y="491.5" text-anchor="middle" fill="#34D399" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600">Host*</text>
+  </g><path d="M 498 228 L 566 202" fill="none" stroke="#34D399" stroke-opacity="0.85" stroke-width="1.6" marker-end="url(#arr-cs)"/>
+  <g>
+    <rect x="512" y="189" width="40" height="18" rx="9" fill="#0B101B" fill-opacity="0.95" stroke="#34D399" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="532" y="201.5" text-anchor="middle" fill="#34D399" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600">REST</text>
+  </g><path d="M 498 347 L 566 210" fill="none" stroke="#64748B" stroke-opacity="0.68" stroke-width="1.6" marker-end="url(#arrm-cs)"/><path d="M 498 464 L 566 368" fill="none" stroke="#34D399" stroke-opacity="0.85" stroke-width="1.6" marker-end="url(#arr-cs)"/><path d="M 866 202 L 934 226" fill="none" stroke="#34D399" stroke-opacity="0.85" stroke-width="1.6" marker-end="url(#arr-cs)"/>
+  <g>
+    <rect x="880" y="187" width="40" height="18" rx="9" fill="#0B101B" fill-opacity="0.95" stroke="#34D399" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="900" y="199.5" text-anchor="middle" fill="#34D399" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600">RLS</text>
+  </g><path d="M 866 532 L 934 388" fill="none" stroke="#38BDF8" stroke-opacity="0.85" stroke-width="1.6" marker-end="url(#arr2-cs)"/>
+  <g>
+    <rect x="877.5" y="435" width="45" height="18" rx="9" fill="#0B101B" fill-opacity="0.95" stroke="#38BDF8" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="900" y="447.5" text-anchor="middle" fill="#38BDF8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600">HTTPS</text>
+  </g><path d="M 866 446 L 934 510" fill="none" stroke="#64748B" stroke-opacity="0.68" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#arrm-cs)"/>
+  <g>
+    <rect x="871.3" y="487" width="57.4" height="18" rx="9" fill="#0B101B" fill-opacity="0.95" stroke="#94A3B8" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="900" y="499.5" text-anchor="middle" fill="#94A3B8" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9" font-weight="600">metrics</text>
+  </g>
+
+  <!-- Footer watermark bar -->
+  <text x="44" y="636" fill="#64748B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" letter-spacing="0.4">ALCAMIE101.GITHUB.IO · SYSTEM ARCHITECTURE BLUEPRINT</text>
+  <text x="1156" y="636" text-anchor="end" fill="#64748B" font-family="JetBrains Mono, ui-monospace, monospace" font-size="9.5" letter-spacing="0.4">16:9 VECTOR DIAGRAM</text>
+</svg>
