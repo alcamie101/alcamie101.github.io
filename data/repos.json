@@ -1,7 +1,7 @@
 {
-  "syncedAt": "2026-12-21T00:25:41.975Z",
+  "syncedAt": "2026-12-21T00:26:35.201Z",
   "syncCapabilities": {
-    "privateAutoSync": true
+    "privateAutoSync": false
   },
   "profile": {
     "login": "alcamie101",
@@ -20,8 +20,8 @@
     "forkRepos": 1,
     "publicRepos": 6,
     "privateRepos": 5,
-    "totalOriginalCommits": 644,
-    "totalCommits": 647,
+    "totalOriginalCommits": 645,
+    "totalCommits": 648,
     "activeSinceYear": 2015,
     "latestYear": 2026
   },
@@ -63,10 +63,10 @@
       "stars": 0,
       "forks": 0,
       "createdAt": "2015-01-01T00:56:22Z",
-      "pushedAt": "2026-12-21T00:22:45Z",
+      "pushedAt": "2026-12-21T00:26:07Z",
       "firstCommitDate": "2015-01-01",
       "lastCommitDate": "2026-12-21",
-      "totalCommits": 5,
+      "totalCommits": 6,
       "activitySeries": [
         0,
         0,
@@ -79,10 +79,17 @@
         0,
         0,
         0,
-        1
+        2
       ],
       "activityWindowLabel": "Last 12 months",
       "milestones": [
+        {
+          "date": "2026-12-21",
+          "type": "docs",
+          "message": "docs: credit son's backend work and active fork on Zook Astro",
+          "sha": "73fee11",
+          "url": "https://github.com/alcamie101/alcamie101.github.io/commit/73fee11bde27814f5e5e7ccbd931e204768b7b32"
+        },
         {
           "date": "2026-12-21",
           "type": "feat",
